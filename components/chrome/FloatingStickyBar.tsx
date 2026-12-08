@@ -10,12 +10,12 @@ import { useBookDemo } from "./useBookDemo";
  */
 export function FloatingStickyBar() {
   const t = useTranslations("nav");
-  const tHero = useTranslations("home.hero");
+  const tFooter = useTranslations("footer");
   const { setOpen: setBookOpen, setSource } = useBookDemo();
 
   return (
     <div className="fixed bottom-0 left-0 right-0 z-30 flex h-[60px] items-center justify-between gap-3 border-t border-line bg-white/95 px-4 backdrop-blur-md md:hidden">
-      <span className="t-label truncate text-ink-faint">{tHero("tagline")}</span>
+      <span className="t-label truncate text-ink-faint">{tFooter("tagline")}</span>
       <button
         type="button"
         onClick={() => {

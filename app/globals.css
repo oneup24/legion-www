@@ -52,8 +52,17 @@
   --color-line-inverse: rgba(255, 255, 255, 0.14);
 
   /* ---- status ---- */
-  --color-success: #1f8a4c;
+  --color-success: #1a7a42;
   --color-error: #c0392b;
+
+  /* ---- pillar tags ----
+     The Ultimate PA answer card tags each line with the pillar it came
+     from. Those three chips are the only place the site uses a second hue,
+     and they only ever appear inside the dark band, where they read as
+     data rather than as brand colour. */
+  --color-pillar-crm: #58a6ff;
+  --color-pillar-commerce: #3fbf87;
+  --color-pillar-finance: #e8b04b;
 
   /* ---- typefaces ----
      Gilroy is a commercial licence and is not bundled. The brand slot
@@ -87,6 +96,12 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
+}
+
+/* Smooth anchor jumps between homepage sections. The reduced-motion block
+   below turns this back off for visitors who ask for it. */
+html {
+  scroll-behavior: smooth;
 }
 
 * {
@@ -217,6 +232,13 @@ a {
 :lang(zh-HK) .t-display-3 {
   letter-spacing: -0.005em;
   font-weight: 600;
+}
+
+/* The homepage hero carries a long Chinese sentence where the English one
+   carries a short one, so the CJK size comes down a step to keep the
+   headline to three lines and the architecture diagram above the fold. */
+:lang(zh-HK) .hero-h1 {
+  font-size: clamp(30px, 4.1vw, 52px);
 }
 
 /* ==========================================================================
@@ -521,56 +543,30 @@ a {
 }
 
 /* ==========================================================================
-   marquee
+   focus + motion
    ========================================================================== */
 
-.marquee {
-  overflow: hidden;
-  -webkit-mask-image: linear-gradient(
-    90deg,
-    transparent,
-    #000 6%,
-    #000 94%,
-    transparent
-  );
-  mask-image: linear-gradient(
-    90deg,
-    transparent,
-    #000 6%,
-    #000 94%,
-    transparent
-  );
-}
-
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: marquee-scroll var(--marquee-duration, 46s) linear infinite;
-}
-
-.marquee:hover .marquee-track,
-.marquee:focus-within .marquee-track {
-  animation-play-state: paused;
-}
-
-@keyframes marquee-scroll {
+/* The panel that swaps when a pillar tab changes. */
+@keyframes panel-in {
   from {
-    transform: translate3d(0, 0, 0);
+    opacity: 0;
+    transform: translateY(10px);
   }
   to {
-    transform: translate3d(-50%, 0, 0);
+    opacity: 1;
+    transform: none;
   }
+}
+
+.panel-in {
+  animation: panel-in 0.34s ease both;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .marquee-track {
+  .panel-in {
     animation: none;
   }
 }
-
-/* ==========================================================================
-   focus + motion
-   ========================================================================== */
 
 :focus-visible {
   outline: 2px solid var(--color-accent);
@@ -640,49 +636,6 @@ textarea::placeholder {
   background: var(--color-canvas);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-card);
-}
-
-/* ==========================================================================
-   hero navigation strip
-   --------------------------------------------------------------------------
-   A row of links pinned to the bottom edge of the hero, the way the
-   reference site carries its section menu.
-   ========================================================================== */
-
-.hero-nav-strip {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-top: 1px solid var(--color-line);
-}
-
-@media (min-width: 768px) {
-  .hero-nav-strip {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 1024px) {
-  .hero-nav-strip {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-  }
-}
-
-.hero-nav-strip a {
-  padding: 18px 16px;
-  font-size: 13px;
-  letter-spacing: 0.02em;
-  color: var(--color-ink-muted);
-  border-right: 1px solid var(--color-line);
-  transition: color 0.18s ease, background-color 0.18s ease;
-}
-
-.hero-nav-strip a:hover {
-  color: var(--color-accent);
-  background: var(--color-canvas-soft);
-}
-
-.hero-nav-strip a:last-child {
-  border-right: 0;
 }
 
 /* ==========================================================================

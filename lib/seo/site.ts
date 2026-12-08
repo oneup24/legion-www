@@ -19,6 +19,23 @@ export const SITE_URL = (
 ).replace(/\/+$/, "");
 
 /**
+ * The base path the app is served under.
+ *
+ * The GitHub Pages build sets NEXT_PUBLIC_BASE_PATH=/legion-www. Next's own
+ * Link and router calls add it automatically, but a plain <a href> does not —
+ * so every hand-written link has to go through withBasePath() or it lands on
+ * the domain root instead of the site.
+ */
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+/** Prefix a root-relative path with the deployment's base path. */
+export function withBasePath(path: string): string {
+  if (!BASE_PATH) return path;
+  if (!path.startsWith("/")) return `${BASE_PATH}/${path}`;
+  return `${BASE_PATH}${path}`;
+}
+
+/**
  * Absolute URL for a file in public/.
  *
  * public/ is copied verbatim into the export, so the file sits next to the

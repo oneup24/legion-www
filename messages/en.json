@@ -9,444 +9,335 @@
     "bookDemo": "Book a demo",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "menu": "Menu"
+    "productMenuLabel": "Open product menu",
+    "productCrm": "CRM",
+    "productCommerce": "Commerce",
+    "productFinance": "Finance (Xero Sync)",
+    "productUltimatePa": "Ultimate PA",
+    "productCrmBlurb": "Clients, staff and partners",
+    "productCommerceBlurb": "E-shop and B2B trade",
+    "productFinanceBlurb": "Cash flow, one-way to Xero",
+    "productUltimatePaBlurb": "Your AI across all three",
+    "languageLabel": "Language",
+    "switchLanguage": "Switch to {lang}"
   },
   "footer": {
     "tagline": "PEOPLE. SYSTEM. PROGRESS.",
-    "eyebrow": "LegionOne",
     "company": "Company",
     "product": "Product",
-    "resources": "Resources",
     "legal": "Legal",
     "rights": "All rights reserved",
     "address": "Hong Kong",
     "privacy": "Privacy",
     "terms": "Terms",
-    "sitemap": "Sitemap",
     "industry": "Industries",
     "security": "Security",
-    "contact": "Contact",
-    "brochure": "Brochure",
-    "backToTop": "Back to top"
+    "crm": "CRM",
+    "commerce": "Commerce",
+    "finance": "Finance",
+    "ultimatePa": "Ultimate PA",
+    "trading": "Trading",
+    "ecommerce": "E-commerce",
+    "professionalServices": "Professional Services"
   },
   "home": {
     "hero": {
-      "eyebrow": "LegionOne · Business operating system",
-      "tagline": "PEOPLE. SYSTEM. PROGRESS.",
-      "headline": "One system. Every team. The same numbers.",
-      "sub": "The ERP + CRM platform built for Hong Kong SMEs. One system for revenue, finance, customers and inventory.",
-      "primaryCta": "Book a free demo",
-      "secondaryCta": "Explore the product",
-      "mockupCaption": "Screens shown are from a work-in-progress build",
-      "tickerLabel": "One system for",
-      "ticker": [
-        "Revenue",
-        "Finance",
-        "Customers",
-        "Inventory",
-        "Quotation",
-        "Order",
-        "Invoice",
-        "Payment",
-        "Reconciliation"
+      "eyebrow": "PEOPLE. SYSTEM. PROGRESS. · BUILT FOR HONG KONG SMES",
+      "h1": "One system. Three pillars. One AI that runs it with you.",
+      "sub": "Unify CRM, Commerce (B2B trading & e-shop), and Finance on one source of truth — then add your Ultimate PA to issue quotations, check stock, and track cash flow across every team.",
+      "primaryCta": "Book a free 15-min demo",
+      "secondaryCta": "See how 3+1 works",
+      "trust": [
+        "Works seamlessly with Xero",
+        "AWS Hong Kong",
+        "ISO 27001 Certified",
+        "Go live in 7 days"
       ],
-      "nav": [
-        {
-          "label": "Product",
-          "href": "/product"
-        },
-        {
-          "label": "Industries",
-          "href": "/use-cases"
-        },
-        {
-          "label": "Pricing",
-          "href": "/pricing"
-        },
-        {
-          "label": "Partners",
-          "href": "/partners"
-        },
-        {
-          "label": "About",
-          "href": "/about"
-        },
-        {
-          "label": "Contact",
-          "href": "/contact"
-        }
-      ],
-      "slideLabel": "Slide"
+      "visual": {
+        "caption": "One source of truth. Three pillars. One AI above them all.",
+        "crm": "CRM",
+        "commerce": "Commerce",
+        "finance": "Finance",
+        "xero": "Xero",
+        "ultimatePa": "Ultimate PA"
+      }
     },
-    "customerLogos": {
-      "eyebrow": "Trusted across Hong Kong industries",
-      "subtitle": "Trading · Professional services · Retail · Manufacturing",
-      "items": [
+    "pillars": {
+      "kicker": "THE THREE PILLARS",
+      "title": "Three pillars. One set of numbers.",
+      "lead": "Start with the pillar that hurts most today. Each one works on its own — connect them and the business finally agrees with itself.",
+      "tabsLabel": "Core modules",
+      "connectLabel": "Connects to",
+      "tabs": [
         {
-          "name": "嘉信貿易",
-          "industry": "Import & export trading"
+          "key": "crm",
+          "index": "01",
+          "label": "CRM",
+          "title": "Every person in your business",
+          "promise": "One unified people depot for every relationship driving your company.",
+          "bullets": [
+            "360° sales client records, pipeline history, and team handoffs in one search.",
+            "Internal HR records, attendance, leave, and staff profiles alongside client ops.",
+            "External partner & supplier directories — zero data lost in personal WhatsApp chats."
+          ],
+          "connect": "Every quotation and order starts with a person on the other side.",
+          "mockup": {
+            "clientName": "嘉信貿易",
+            "clientType": "Client",
+            "tierLabel": "Tier",
+            "tier": "A — VIP",
+            "repLabel": "Assigned rep",
+            "rep": "Ken Lam",
+            "quotationsTitle": "Quotations",
+            "quotations": [
+              "QT-2026-0142 · HK$264,000",
+              "QT-2026-0118 · HK$91,500"
+            ],
+            "timelineTitle": "Activity timeline",
+            "timeline": [
+              "Call logged · 6 days ago",
+              "Price list updated",
+              "Order SO-2026-0842 confirmed"
+            ]
+          }
         },
         {
-          "name": "明華會計師事務所",
-          "industry": "Accounting"
-        },
-        {
-          "name": "立信設計",
-          "industry": "Design"
-        },
-        {
-          "name": "鴻圖工程",
-          "industry": "Construction & engineering"
-        },
-        {
-          "name": "永勝物流",
-          "industry": "Logistics"
-        },
-        {
-          "name": "新世紀科技",
-          "industry": "Technology"
-        },
-        {
-          "name": "中興食品",
-          "industry": "Food & beverage"
-        },
-        {
-          "name": "華聯集團",
-          "industry": "Retail"
-        }
-      ]
-    },
-    "keyFeatures": {
-      "label": "Key LegionOne features",
-      "headline": "Four core modules. In every plan.",
-      "sub": "The four capabilities every LegionOne plan includes — the part of the system your team touches every single day.",
-      "tag": "Core module",
-      "items": [
-        {
-          "key": "dashboard",
-          "title": "Dashboard",
-          "summary": "The whole company, on one page."
+          "key": "commerce",
+          "index": "02",
+          "label": "Commerce",
+          "title": "E-shop & Traditional B2B Trade",
+          "promise": "Built for both online e-shops and traditional offline B2B trading companies.",
+          "bullets": [
+            "Fast quotations, online sign-off, and one-click conversion to sales orders.",
+            "Live multi-warehouse inventory with batch, serial, expiry, and reorder alerts.",
+            "Logistics fulfillment through to locked invoices — pushed cleanly to Finance."
+          ],
+          "connect": "Commerce locks the invoice; Finance never re-keys it.",
+          "mockup": {
+            "orderId": "SO-2026-0842",
+            "statusLabel": "Status",
+            "statusOpen": "Awaiting confirmation",
+            "statusDone": "Locked invoice issued → sent to Finance ✓",
+            "stockLine": "Stock deducted: −50 units",
+            "lines": [
+              "SKU-B205 · 50 units",
+              "Warehouse: HK-KwaiChung",
+              "Freight: SF Express"
+            ],
+            "actionPending": "Confirm & issue invoice",
+            "actionDone": "Invoice locked"
+          }
         },
         {
           "key": "finance",
-          "title": "Finance",
-          "summary": "From invoice to ageing, say goodbye to month-end sprints."
-        },
-        {
-          "key": "crm",
-          "title": "CRM",
-          "summary": "Customer records, pipeline and contact history, together."
-        },
-        {
-          "key": "inventory",
-          "title": "Inventory",
-          "summary": "Live stock — no more stockouts or overstocking."
+          "index": "03",
+          "label": "Finance",
+          "title": "Clear money in & out, built for Xero",
+          "promise": "Real-time cash flow and receivables control — without replacing your accountant's Xero.",
+          "bullets": [
+            "Confirmed invoices flow one-way from Commerce into live AR & AP ageing.",
+            "Automated overdue payment queues and real-time cash-flow visibility.",
+            "Clean 1-click sync to Xero for statutory general ledger, bank feed, and audit."
+          ],
+          "connect": "One-way sync means your accountant's ledger is never overwritten.",
+          "mockup": {
+            "invoiceId": "INV-2026-0842",
+            "amount": "HK$186,000",
+            "overdue": "Overdue 34 days",
+            "syncedBadge": "Synced to Xero ✓",
+            "auditBadge": "Audit trail locked",
+            "ageingTitle": "AR ageing",
+            "ageing": [
+              {
+                "label": "Current",
+                "value": "HK$412,500"
+              },
+              {
+                "label": "1–30 days",
+                "value": "HK$98,000"
+              },
+              {
+                "label": "31–60 days",
+                "value": "HK$186,000"
+              }
+            ]
+          }
         }
       ]
     },
-    "manifesto": {
-      "label": "What we believe",
-      "quote": "Hong Kong SMEs are not short of tools. They are short of tools that speak the same language.",
-      "body": "So LegionOne was built as one system from day one — quotation, order, invoice, payment, inventory and customers all run on the same data, so every department is reading the same numbers.",
-      "cta": "See how the system runs"
-    },
-    "productPreview": {
-      "eyebrow": "Product preview",
-      "headline": "See the LegionOne interface.",
-      "sub": "Three modules — dashboard, finance and CRM — one click apart.",
-      "tabs": {
-        "dashboard": "Dashboard",
-        "finance": "Finance",
-        "crm": "CRM"
-      },
-      "chips": {
-        "dashboard": [
-          "KPI cards",
-          "Revenue trend",
-          "Recent activity",
-          "Custom dashboards"
-        ],
-        "finance": [
-          "AR & AP ageing",
-          "Invoice flow",
-          "Cash-flow forecast",
-          "Multi-currency & tax"
-        ],
-        "crm": [
-          "Pipeline board",
-          "360° customer record",
-          "Contact history",
-          "WhatsApp & email"
-        ]
-      },
-      "descriptions": {
-        "dashboard": "KPI cards, a revenue trend and recent activity — the whole company on one page.",
-        "finance": "AR and AP ageing, invoice handling and cash-flow forecast — financial health at a glance.",
-        "crm": "Pipeline board, customer list and a contact drawer, so no follow-up slips."
-      },
-      "cardCta": "See it"
-    },
-    "otherFunctions": {
-      "label": "Other functions",
-      "headline": "Everything else in the platform.",
-      "sub": "The remaining modules, the integrations, and the ways LegionOne fits the way your team already works.",
-      "items": [
+    "ultimatePa": {
+      "kicker": "OVERARCHING AI ADD-ON · CROSS-PILLAR EXECUTION",
+      "title": "Meet your Ultimate PA. The boss's view across all three pillars.",
+      "sub": "Use it on one pillar to speed up daily admin — or connect all three so one question reveals your entire business truth. AI drafts. You approve.",
+      "connectedLabel": "Connected across",
+      "pillars": [
+        "CRM",
+        "Commerce",
+        "Finance",
+        "Ultimate PA"
+      ],
+      "presetsLabel": "Try a prompt",
+      "presets": [
         {
-          "key": "sales",
-          "meta": "Sales & Quotation",
-          "title": "Quotation, order and invoice without a break."
+          "key": "bossCheck",
+          "label": "Cross-pillar boss check",
+          "prompt": "Which overdue invoice >30 days is largest this month, who is the sales rep, and do we have stock for their usual SKU?",
+          "response": {
+            "tag": "Finance",
+            "headline": "嘉信貿易 (INV-2026-0842)",
+            "meta": "Overdue 34 days · HK$186,000",
+            "note": "Synced with Xero",
+            "rows": [
+              {
+                "tag": "CRM",
+                "headline": "Account owner: Ken Lam",
+                "meta": "Last touchpoint: 6 days ago"
+              },
+              {
+                "tag": "Commerce",
+                "headline": "Usual item SKU-A102: 140 units left",
+                "meta": "Below reorder threshold"
+              }
+            ],
+            "tiles": [],
+            "actions": [
+              "Send Gentle Reminder",
+              "Assign Task to Ken",
+              "Draft Reorder PO"
+            ]
+          }
         },
         {
-          "key": "hr",
-          "meta": "HR",
-          "title": "Staff records, attendance, leave and payroll, in one place."
+          "key": "orderExec",
+          "label": "AI order execution",
+          "prompt": "Draft a quotation for 立信設計 for 200 units of SKU-B205 using their VIP tier price and check warehouse stock.",
+          "response": {
+            "tag": "Commerce",
+            "headline": "Quotation QT-2026-0147 ready to send",
+            "meta": "立信設計 · 200 units · SKU-B205",
+            "note": "Cost and margin checked",
+            "rows": [
+              {
+                "tag": "CRM",
+                "headline": "VIP tier price applied: HK$1,180 / unit",
+                "meta": "立信設計 — tier A"
+              },
+              {
+                "tag": "Commerce",
+                "headline": "480 units in HK-KwaiChung Warehouse",
+                "meta": "SKU-B205 — stock sufficient"
+              },
+              {
+                "tag": "Finance",
+                "headline": "Gross margin 34.2%",
+                "meta": "After cost and freight"
+              }
+            ],
+            "tiles": [],
+            "actions": [
+              "Approve & Send Quotation"
+            ]
+          }
         },
         {
-          "key": "automation",
-          "meta": "Automation",
-          "title": "A rules engine that takes the repetition off your team."
-        },
-        {
-          "key": "integrations",
-          "meta": "Integrations",
-          "title": "API, webhooks and file import/export — it slots into the tools you have today."
-        },
-        {
-          "key": "sync",
-          "meta": "Any device",
-          "title": "Cloud sync across phone, tablet and desktop, so approvals happen wherever you are."
-        },
-        {
-          "key": "templates",
-          "meta": "Industry templates",
-          "title": "We begin from an industry template, so you are not assembling modules from nothing."
+          "key": "cashBrief",
+          "label": "End-of-day cashflow brief",
+          "prompt": "Give me today's sales summary, gross margin, and payments cleared in Xero.",
+          "response": {
+            "tag": "Finance",
+            "headline": "Today's brief",
+            "meta": "Closed 18:30 · auto-generated",
+            "note": "Audit trail preserved",
+            "rows": [],
+            "tiles": [
+              {
+                "label": "Today's orders",
+                "value": "HK$94,500"
+              },
+              {
+                "label": "Live margin",
+                "value": "31.8%"
+              },
+              {
+                "label": "Cleared via Xero",
+                "value": "HK$142,000"
+              }
+            ],
+            "actions": []
+          }
         }
       ]
     },
-    "services": {
-      "label": "Services",
-      "headline": "Seven modules. One platform.",
-      "lead": "Each module handles one job, and hands straight over to the next — from the first quotation to the final reconciliation.",
-      "items": [
+    "flow": {
+      "kicker": "END TO END",
+      "title": "From first quote to Xero reconciliation — zero duplicate entry.",
+      "lead": "One thread runs from the first quote to the audited ledger. Nothing is re-keyed, nothing is reconciled twice.",
+      "steps": [
         {
           "index": "01",
-          "title": "Dashboard",
-          "desc": "The whole company on one page: revenue, gross margin, receivables due and stock value, live."
+          "title": "Quote",
+          "tag": "Ultimate PA + Commerce",
+          "body": "Generate accurate B2B or e-shop quotations in seconds with live cost and margin checks."
         },
         {
           "index": "02",
-          "title": "Finance",
-          "desc": "AR and AP ageing, invoicing, collection and cash-flow forecast — so month-end stops being a fire drill."
+          "title": "Fulfill",
+          "tag": "Commerce + CRM",
+          "body": "One click converts quote to order — stock deducts, logistics dispatches, and CRM logs the customer update."
         },
         {
           "index": "03",
-          "title": "CRM",
-          "desc": "Pipeline, customer records and every contact in one place, so follow-ups never fall through."
+          "title": "Lock invoice",
+          "tag": "Commerce → Finance",
+          "body": "Confirmed invoice locks and pushes one-way into Finance, updating AR ageing instantly with zero edit conflicts."
         },
         {
           "index": "04",
-          "title": "Inventory",
-          "desc": "Live stock across warehouses, with batch, serial and expiry tracking plus automatic reorder alerts."
-        },
-        {
-          "index": "05",
-          "title": "Sales & Quotation",
-          "desc": "Drag-and-drop quotations, online customer sign-off, and one-click conversion to order or invoice."
-        },
-        {
-          "index": "06",
-          "title": "HR",
-          "desc": "Employee records, attendance, leave and payroll, including MPF handling, in one system."
-        },
-        {
-          "index": "07",
-          "title": "Automation",
-          "desc": "A rules engine that handles the repetitive work: triggers, notifications and API connections."
+          "title": "Reconcile",
+          "tag": "Finance ↔ Xero",
+          "body": "Overdue collections queue automatically while clean, audit-ready entries sync straight to Xero."
         }
-      ],
-      "cta": "More about our modules"
+      ]
     },
-    "work": {
-      "label": "Featured work",
-      "headline": "Two industries, read differently.",
-      "lead": "The process can be shared. The details have to speak your industry. These are the two we know best.",
-      "items": [
+    "trust": {
+      "kicker": "LOW-RISK ADOPTION",
+      "title": "Live in a week. Your accountant stays your accountant.",
+      "lead": "We start from what you already run — Excel, your e-shop, your Xero — and map it in rather than replace it.",
+      "onboardingTitle": "7-day onboarding",
+      "onboarding": [
         {
           "index": "01",
-          "key": "trading",
-          "title": "Trading company",
-          "role": "Import & export, supply chain, inventory",
-          "desc": "From quotation through shipping and payment, every status moves on its own."
+          "title": "Map",
+          "body": "Review your current Excel, e-shop & Xero setup"
         },
         {
           "index": "02",
-          "key": "professionalServices",
-          "title": "Professional services",
-          "role": "Accounting, legal, consulting",
-          "desc": "Clients, projects, time and invoices held together, so partners share one view."
+          "title": "Match",
+          "body": "Start from 15+ Hong Kong industry templates"
+        },
+        {
+          "index": "03",
+          "title": "Go live",
+          "body": "Live in 7 days on average, tuned to your workflow"
         }
       ],
-      "cta": "See all work"
+      "metricsTitle": "By the numbers",
+      "metrics": [
+        "15+ Industry Templates",
+        "40% Less Admin Time",
+        "50+ Partners",
+        "7 Days Avg. Go-Live"
+      ],
+      "partnerTitle": "Built to work with your accountant, not fight them.",
+      "partnerBody": "LegionOne keeps your clients' quotes, stock, and invoices clean every day — and pushes audit-ready records straight into Xero.",
+      "partnerCta": "Explore Partner Program →"
     },
-    "pains": {
-      "label": "Six daily pains",
-      "headline": "The same working day. A completely different outcome.",
-      "lead": "Six problems Hong Kong owners hit every day — and what they look like once LegionOne is in place.",
-      "painLabel": "Today",
-      "solutionLabel": "With LegionOne",
-      "rows": [
-        {
-          "number": "01",
-          "title": "Tools scattered everywhere",
-          "pain": "Excel, WhatsApp, the banking app and the CRM each keep their own version. Nothing ever matches.",
-          "solution": "Quotations, orders, invoices and payments share one source of truth. Nobody reconciles by hand."
-        },
-        {
-          "number": "02",
-          "title": "Customers go quiet",
-          "pain": "Client records are scattered across four colleagues' personal WhatsApp lists.",
-          "solution": "A 360° customer record: contact history, quotations and invoices, one search away."
-        },
-        {
-          "number": "03",
-          "title": "Month-end is a sprint",
-          "pain": "Reconciliation takes three days and the margin figure is always an approximation.",
-          "solution": "Live AR and AP ageing and live gross margin. Month-end finishes inside a day."
-        },
-        {
-          "number": "04",
-          "title": "Out of reach while travelling",
-          "pain": "The boss is on a trip and finance, orders and stock are all out of contact.",
-          "solution": "Cloud sync across phone, tablet and desktop, so approvals happen wherever you are."
-        },
-        {
-          "number": "05",
-          "title": "Collections get missed",
-          "pain": "Overdue invoices sit there and someone has to chase each customer by WhatsApp.",
-          "solution": "AR ageing reports trigger the collection list automatically, and follow-up rates improve within seven days."
-        },
-        {
-          "number": "06",
-          "title": "Reports arrive late",
-          "pain": "Weekly and monthly reports are hand-built in Excel, so the boss is always reading last week's numbers.",
-          "solution": "The dashboard refreshes live: today's sales and every outstanding receivable, in one view."
-        }
-      ]
-    },
-    "day": {
-      "label": "One working day",
-      "headline": "Five decisions a day that used to need reconciling.",
-      "lead": "The same hours, done differently, end very differently. This is how a trading SME moves from quotation to reconciliation on LegionOne.",
-      "steps": [
-        {
-          "number": "01",
-          "time": "09:00",
-          "title": "Quotation — one version is enough",
-          "desc": "The customer wants goods, so costs, tax and lead time are pulled together inside the system before a single quotation goes out. Revise it as often as you like; it is still the same version.",
-          "modules": [
-            "Sales & Quotation"
-          ]
-        },
-        {
-          "number": "02",
-          "time": "10:30",
-          "title": "Order — one action, four updates",
-          "desc": "Once the customer confirms, the quotation becomes an order. Stock is decremented, a purchase order is raised and the follow-up is written onto the customer record — at the same time.",
-          "modules": [
-            "Sales & Quotation",
-            "Inventory",
-            "CRM"
-          ]
-        },
-        {
-          "number": "03",
-          "time": "14:00",
-          "title": "Invoice — ageing updates instantly",
-          "desc": "Invoices are raised from the order and AR and AP ageing refresh straight away, so you know which payment is outstanding without waiting for month-end.",
-          "modules": [
-            "Finance"
-          ]
-        },
-        {
-          "number": "04",
-          "time": "16:00",
-          "title": "Payment — collections queue themselves",
-          "desc": "Ageing reports build the collection list for you and the cash-flow forecast updates in step, so nobody has to message each customer by hand.",
-          "modules": [
-            "Finance"
-          ]
-        },
-        {
-          "number": "05",
-          "time": "Month end",
-          "title": "Reconciliation — differences itemised",
-          "desc": "The bank statement is imported, accounts match automatically, and each difference is flagged. Month-end is no longer a cell-by-cell check of an Excel sheet.",
-          "modules": [
-            "Finance",
-            "Dashboard"
-          ]
-        }
-      ]
-    },
-    "methodology": {
-      "kicker": "Onboarding in three steps",
-      "headline": "We will not make you start from zero, and we will not make you work around the system.",
-      "lead": "Going live is not a matter of swapping one piece of software for another. We work in three steps, and each one starts by looking at how you operate today.",
-      "steps": [
-        {
-          "number": "01",
-          "title": "Map what you have",
-          "desc": "We start with the tools and the processes you already run, so we can see exactly where the duplication is and where the numbers disagree.",
-          "tags": [
-            "Process mapping",
-            "Tool consolidation"
-          ]
-        },
-        {
-          "number": "02",
-          "title": "Match a template",
-          "desc": "We begin from an industry template, so you are not assembling modules from nothing — each one is checked against how your business really works.",
-          "tags": [
-            "Industry template",
-            "Adjusted to fit"
-          ]
-        },
-        {
-          "number": "03",
-          "title": "Go live and tune",
-          "desc": "We adjust the flows and the reports against how you actually operate. The system has to fit you, not the other way round.",
-          "tags": [
-            "Process tuning",
-            "Report tuning"
-          ]
-        }
-      ]
-    },
-    "numbers": {
-      "label": "By the numbers",
-      "headline": "The numbers say it for us.",
-      "stats": [
-        {
-          "value": "5",
-          "suffix": "+",
-          "label": "Industry templates"
-        },
-        {
-          "value": "40",
-          "suffix": "%",
-          "label": "Less administrative time"
-        },
-        {
-          "value": "50",
-          "suffix": "+",
-          "label": "Partners"
-        },
-        {
-          "value": "7",
-          "suffix": " days",
-          "label": "Average time to go live"
-        }
-      ]
+    "final": {
+      "kicker": "START HERE",
+      "headline": "Three fewer evenings with Excel. One Ultimate PA on your side.",
+      "sub": "Book a free 15-minute live demo using a real Hong Kong workflow — including 1-click Xero sync.",
+      "primaryCta": "Book a free 15-min demo",
+      "secondaryCta": "WhatsApp Us"
     },
     "security": {
       "label": "Enterprise security",
@@ -469,19 +360,6 @@
           "desc": "Cybersecurity certification"
         }
       ]
-    },
-    "partner": {
-      "label": "Partners",
-      "headline": "Build the next chapter with LegionOne.",
-      "sub": "Accounting firms, ERP consultants and IT companies — together we can give Hong Kong SMEs better tools.",
-      "cta": "See how partnership works"
-    },
-    "final": {
-      "label": "Get started",
-      "headline": "Three fewer evenings with Excel.",
-      "sub": "A free 15-minute demo, so you can see for yourself whether it saves your month-end overtime.",
-      "primaryCta": "Book a free demo",
-      "secondaryCta": "Contact us"
     }
   },
   "product": {

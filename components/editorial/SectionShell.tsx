@@ -35,6 +35,7 @@ export function SectionShell({
   hexField = false,
   fieldOpacity = 0.05,
   contentClassName = "",
+  id,
 }: {
   tone?: SectionTone;
   children: React.ReactNode;
@@ -42,9 +43,11 @@ export function SectionShell({
   hexField?: boolean;
   fieldOpacity?: number;
   contentClassName?: string;
+  id?: string;
 }) {
   return (
     <section
+      id={id}
       className={`relative overflow-hidden ${TONE_CLASS[tone]} ${className}`}
     >
       {hexField ? (

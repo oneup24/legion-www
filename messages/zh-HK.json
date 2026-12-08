@@ -1,452 +1,343 @@
 {
   "nav": {
-    "products": "產品功能",
-    "useCases": "應用場景",
+    "products": "產品",
+    "useCases": "行業",
     "partners": "合作夥伴",
-    "pricing": "定價",
+    "pricing": "收費",
     "about": "關於我們",
-    "contact": "聯絡我們",
+    "contact": "聯絡",
     "bookDemo": "預約示範",
     "openMenu": "開啟選單",
     "closeMenu": "關閉選單",
-    "menu": "選單"
+    "productMenuLabel": "開啟產品選單",
+    "productCrm": "CRM",
+    "productCommerce": "Commerce",
+    "productFinance": "Finance（Xero 對接）",
+    "productUltimatePa": "Ultimate PA",
+    "productCrmBlurb": "客戶、員工與夥伴",
+    "productCommerceBlurb": "網店與 B2B 貿易",
+    "productFinanceBlurb": "資金出入，單向對接 Xero",
+    "productUltimatePaBlurb": "三板塊之上的 AI",
+    "languageLabel": "語言",
+    "switchLanguage": "切換至{lang}"
   },
   "footer": {
-    "tagline": "少數精銳，全力出擊。",
-    "eyebrow": "LegionOne",
+    "tagline": "PEOPLE. SYSTEM. PROGRESS.",
     "company": "公司",
     "product": "產品",
-    "resources": "資源",
     "legal": "法律",
     "rights": "版權所有",
     "address": "香港",
     "privacy": "私隱政策",
-    "terms": "使用條款",
-    "sitemap": "網站地圖",
+    "terms": "服務條款",
     "industry": "行業",
-    "security": "資訊安全",
-    "contact": "聯絡我們",
-    "brochure": "產品手冊",
-    "backToTop": "回到頂部"
+    "security": "保安",
+    "crm": "CRM",
+    "commerce": "Commerce",
+    "finance": "Finance",
+    "ultimatePa": "Ultimate PA",
+    "trading": "貿易",
+    "ecommerce": "電商",
+    "professionalServices": "專業服務"
   },
   "home": {
     "hero": {
-      "eyebrow": "LegionOne · 商務作業系統",
-      "tagline": "少數精銳，全力出擊。",
-      "headline": "一個系統。每個部門。同一個數。",
-      "sub": "為香港中小企而設的 ERP + CRM 平台。一個系統，統一營收、財務、客戶與庫存。",
-      "primaryCta": "預約免費示範",
-      "secondaryCta": "了解產品功能",
-      "mockupCaption": "畫面為開發中版本",
-      "tickerLabel": "一個系統，統一",
-      "ticker": [
-        "統一營收",
-        "統一財務",
-        "統一客戶",
-        "統一庫存",
-        "報價",
-        "訂單",
-        "發票",
-        "收款",
-        "對賬"
+      "eyebrow": "PEOPLE. SYSTEM. PROGRESS. · 專為香港中小企打造的一站式營運引擎",
+      "h1": "一套系統，管好人、單、錢。再配一位幫你落手做生意的 AI 私人助理。",
+      "sub": "將 CRM 客戶與人事、Commerce 網店及貿易進銷存、Finance 資金進出打通成同一組數據；配搭頂層 Ultimate PA，幫老闆實時掌控全局，直接指令系統出單跟進。",
+      "primaryCta": "預約 15 分鐘免費示範",
+      "secondaryCta": "了解 3+1 系統架構",
+      "trust": [
+        "無縫對接 Xero",
+        "AWS 香港區",
+        "ISO 27001 認證",
+        "7 天上線"
       ],
-      "nav": [
-        {
-          "label": "產品功能",
-          "href": "/product"
-        },
-        {
-          "label": "應用場景",
-          "href": "/use-cases"
-        },
-        {
-          "label": "定價",
-          "href": "/pricing"
-        },
-        {
-          "label": "合作夥伴",
-          "href": "/partners"
-        },
-        {
-          "label": "關於我們",
-          "href": "/about"
-        },
-        {
-          "label": "聯絡我們",
-          "href": "/contact"
-        }
-      ],
-      "slideLabel": "投影片"
+      "visual": {
+        "caption": "一套數據，三大板塊，上面再加一個 AI。",
+        "crm": "CRM",
+        "commerce": "Commerce",
+        "finance": "Finance",
+        "xero": "Xero",
+        "ultimatePa": "Ultimate PA"
+      }
     },
-    "customerLogos": {
-      "eyebrow": "受香港各行業信賴",
-      "subtitle": "貿易 · 專業服務 · 零售 · 製造",
-      "items": [
+    "pillars": {
+      "kicker": "三大核心板塊",
+      "title": "三大板塊，一套數字。",
+      "lead": "先解決今日最痛嗰個板塊。每一個單獨用已經有用；連埋一齊，公司啲數字先至真正對得上。",
+      "tabsLabel": "核心模組",
+      "connectLabel": "連接至",
+      "tabs": [
         {
-          "name": "嘉信貿易",
-          "industry": "進出口貿易"
+          "key": "crm",
+          "index": "01",
+          "label": "CRM",
+          "title": "管人：客戶、員工與夥伴",
+          "promise": "所有與「人」相關的關係，歸入同一個底層資料庫。",
+          "bullets": [
+            "360° 客戶檔案、跟單歷史同交接紀錄，一個搜尋就搵到。",
+            "內部人事檔案、考勤、假期同員工資料，同客戶營運一齊管理。",
+            "外部夥伴同供應商名錄——資料唔再冇咗喺私人 WhatsApp 對話入面。"
+          ],
+          "connect": "每一張報價、每一張訂單，都由另一邊嘅一個人開始。",
+          "mockup": {
+            "clientName": "嘉信貿易",
+            "clientType": "客戶",
+            "tierLabel": "級別",
+            "tier": "A — VIP",
+            "repLabel": "負責人",
+            "rep": "Ken Lam",
+            "quotationsTitle": "報價單",
+            "quotations": [
+              "QT-2026-0142 · HK$264,000",
+              "QT-2026-0118 · HK$91,500"
+            ],
+            "timelineTitle": "活動紀錄",
+            "timeline": [
+              "已記錄致電 · 6 日前",
+              "價目表已更新",
+              "訂單 SO-2026-0842 已確認"
+            ]
+          }
         },
         {
-          "name": "明華會計師事務所",
-          "industry": "會計"
-        },
-        {
-          "name": "立信設計",
-          "industry": "設計"
-        },
-        {
-          "name": "鴻圖工程",
-          "industry": "建築工程"
-        },
-        {
-          "name": "永勝物流",
-          "industry": "物流"
-        },
-        {
-          "name": "新世紀科技",
-          "industry": "科技"
-        },
-        {
-          "name": "中興食品",
-          "industry": "食品"
-        },
-        {
-          "name": "華聯集團",
-          "industry": "零售"
-        }
-      ]
-    },
-    "keyFeatures": {
-      "label": "核心功能",
-      "headline": "四大核心模組，每個方案都包括。",
-      "sub": "每個 LegionOne 方案都包括嘅四項核心能力——亦係你團隊日日會用到嗰部分。",
-      "tag": "核心模組",
-      "items": [
-        {
-          "key": "dashboard",
-          "title": "Dashboard",
-          "summary": "公司全局，一頁掌握。"
+          "key": "commerce",
+          "index": "02",
+          "label": "Commerce",
+          "title": "管單與貨：網店 × 傳統 B2B 貿易",
+          "promise": "同時支援網上商店（E-shop）及傳統線下 B2B 貿易流程。",
+          "bullets": [
+            "快速報價、網上確認，一鍵轉成銷售訂單。",
+            "多倉即時庫存，支援批次、序號、保質期同補貨提示。",
+            "由物流出貨到鎖定發票，一路乾淨咁推入 Finance。"
+          ],
+          "connect": "由 Commerce 鎖發票，Finance 唔使再抄一次。",
+          "mockup": {
+            "orderId": "SO-2026-0842",
+            "statusLabel": "狀態",
+            "statusOpen": "等待確認",
+            "statusDone": "發票已鎖定 → 已傳送 Finance ✓",
+            "stockLine": "已扣庫存：−50 件",
+            "lines": [
+              "SKU-B205 · 50 件",
+              "貨倉：葵涌倉",
+              "物流：順豐"
+            ],
+            "actionPending": "確認並發出發票",
+            "actionDone": "發票已鎖定"
+          }
         },
         {
           "key": "finance",
-          "title": "財務管理",
-          "summary": "從發票到帳齡，告別月底趕數。"
-        },
-        {
-          "key": "crm",
-          "title": "CRM 客戶管理",
-          "summary": "客戶資料、銷售管道、聯絡紀錄集中管理。"
-        },
-        {
-          "key": "inventory",
-          "title": "庫存管理",
-          "summary": "即時庫存，告別缺貨與囤貨。"
+          "index": "03",
+          "label": "Finance",
+          "title": "管錢：資金進出 × 無縫對接 Xero",
+          "promise": "即時掌握資金進出與應收賬款，同時一鍵同步 Xero 供會計師核數。",
+          "bullets": [
+            "確認發票由 Commerce 單向流入，即時更新應收及應付賬齡。",
+            "自動排隊處理逾期收款，資金流向即時可見。",
+            "一鍵同步 Xero，法定總帳、銀行流水同審計紀錄齊全。"
+          ],
+          "connect": "單向同步，即係你會計師嘅總帳永遠唔會俾人覆寫。",
+          "mockup": {
+            "invoiceId": "INV-2026-0842",
+            "amount": "HK$186,000",
+            "overdue": "已逾期 34 日",
+            "syncedBadge": "已同步至 Xero ✓",
+            "auditBadge": "審計紀錄已鎖定",
+            "ageingTitle": "應收賬齡",
+            "ageing": [
+              {
+                "label": "未到期",
+                "value": "HK$412,500"
+              },
+              {
+                "label": "1–30 日",
+                "value": "HK$98,000"
+              },
+              {
+                "label": "31–60 日",
+                "value": "HK$186,000"
+              }
+            ]
+          }
         }
       ]
     },
-    "manifesto": {
-      "label": "我們相信",
-      "quote": "香港中小企唔係唔識用工具，係工具太多，每個都講緊唔同語言。",
-      "body": "所以 LegionOne 由第一日就係一個系統 — 報價、訂單、發票、收款、庫存、客戶，全部用同一份資料，每個部門睇到嘅都係同一個數。",
-      "cta": "看看系統點行"
-    },
-    "productPreview": {
-      "eyebrow": "產品預覽",
-      "headline": "看看 LegionOne 介面。",
-      "sub": "Dashboard、財務、CRM 三大模組切換瀏覽。",
-      "tabs": {
-        "dashboard": "Dashboard",
-        "finance": "財務",
-        "crm": "CRM"
-      },
-      "chips": {
-        "dashboard": [
-          "KPI 卡片",
-          "營收趨勢圖",
-          "近期活動",
-          "自訂儀表板"
-        ],
-        "finance": [
-          "AR／AP 帳齡",
-          "發票一條龍",
-          "現金流預測",
-          "多幣別多稅制"
-        ],
-        "crm": [
-          "銷售管道看板",
-          "客戶 360° 主檔",
-          "聯絡紀錄關聯",
-          "WhatsApp / Email 整合"
-        ]
-      },
-      "descriptions": {
-        "dashboard": "KPI 卡片、營收趨勢圖、近期活動 — 一頁掌握公司全局。",
-        "finance": "AR／AP 帳齡、發票管理、現金流預測，財務健康一目了然。",
-        "crm": "銷售管道看板、客戶名單、聯絡人抽屜，跟進不漏接。"
-      },
-      "cardCta": "睇下"
-    },
-    "otherFunctions": {
-      "label": "其他功能",
-      "headline": "平台仲有更多功能。",
-      "sub": "其餘三個模組、整合生態，同埋 LegionOne 點樣貼你現時嘅工作方式。",
-      "items": [
+    "ultimatePa": {
+      "kicker": "額外增值頂層大腦 · 橫跨三大板塊的 AI 執行引擎",
+      "title": "你的 Ultimate PA：睇晒「人、單、錢」，仲幫你直接落手出單。",
+      "sub": "單獨使用加速日常出單；集齊三大板塊，一句日常對話即刻打通全公司數據。AI 負責草擬執行，最終審批權永遠歸你。",
+      "connectedLabel": "已連接",
+      "pillars": [
+        "CRM",
+        "Commerce",
+        "Finance",
+        "Ultimate PA"
+      ],
+      "presetsLabel": "試一個指令",
+      "presets": [
         {
-          "key": "sales",
-          "meta": "銷售與報價",
-          "title": "報價 → 訂單 → 發票，一氣呵成。"
+          "key": "bossCheck",
+          "label": "跨板塊老闆查數",
+          "prompt": "本月邊張逾期超過 30 日嘅發票最大？負責嘅銷售係邊個？我哋常賣嗰個 SKU 仲有冇貨？",
+          "response": {
+            "tag": "Finance",
+            "headline": "嘉信貿易（INV-2026-0842）",
+            "meta": "逾期 34 日 · HK$186,000",
+            "note": "已同 Xero 同步",
+            "rows": [
+              {
+                "tag": "CRM",
+                "headline": "客戶負責人：Ken Lam",
+                "meta": "上次接觸：6 日前"
+              },
+              {
+                "tag": "Commerce",
+                "headline": "常賣貨品 SKU-A102：尚餘 140 件",
+                "meta": "低於補貨門檻"
+              }
+            ],
+            "tiles": [],
+            "actions": [
+              "溫柔提示付款",
+              "指派工作俾 Ken",
+              "草擬補貨訂單"
+            ]
+          }
         },
         {
-          "key": "hr",
-          "meta": "人力資源",
-          "title": "員工資料、出勤、假期、薪酬，一站管理。"
+          "key": "orderExec",
+          "label": "AI 自動出單",
+          "prompt": "為立信設計草擬一張報價：SKU-B205 200 件，用佢哋 VIP 級價格，並檢查貨倉庫存。",
+          "response": {
+            "tag": "Commerce",
+            "headline": "報價單 QT-2026-0147 準備就緒",
+            "meta": "立信設計 · 200 件 · SKU-B205",
+            "note": "已核對成本同毛利",
+            "rows": [
+              {
+                "tag": "CRM",
+                "headline": "已套用 VIP 級價格：每件 HK$1,180",
+                "meta": "立信設計 — A 級"
+              },
+              {
+                "tag": "Commerce",
+                "headline": "葵涌貨倉尚餘 480 件",
+                "meta": "SKU-B205 — 庫存足夠"
+              },
+              {
+                "tag": "Finance",
+                "headline": "毛利率 34.2%",
+                "meta": "已計成本及運費"
+              }
+            ],
+            "tiles": [],
+            "actions": [
+              "批准並發出報價單"
+            ]
+          }
         },
         {
-          "key": "automation",
-          "meta": "自動化工作流",
-          "title": "規則引擎，把重複交給系統。"
-        },
-        {
-          "key": "integrations",
-          "meta": "整合生態",
-          "title": "內建 API、Webhook 同檔案匯入／匯出，連接你現正使用嘅工具。"
-        },
-        {
-          "key": "sync",
-          "meta": "跨裝置",
-          "title": "雲端即時同步，手機、平板、桌面無縫銜接。"
-        },
-        {
-          "key": "templates",
-          "meta": "行業模板",
-          "title": "由行業模板起步，唔使由零開始逐個模組砌。"
+          "key": "cashBrief",
+          "label": "收工現金流總結",
+          "prompt": "今日銷售總結、毛利，同埋已經喺 Xero 對咗嘅款項。",
+          "response": {
+            "tag": "Finance",
+            "headline": "今日總結",
+            "meta": "18:30 自動生成",
+            "note": "審計紀錄已保留",
+            "rows": [],
+            "tiles": [
+              {
+                "label": "今日訂單",
+                "value": "HK$94,500"
+              },
+              {
+                "label": "即時毛利率",
+                "value": "31.8%"
+              },
+              {
+                "label": "經 Xero 對數",
+                "value": "HK$142,000"
+              }
+            ],
+            "actions": []
+          }
         }
       ]
     },
-    "services": {
-      "label": "服務",
-      "headline": "七大模組，一個平台。",
-      "lead": "每個模組處理一件事，交完畀下一個 — 由第一張報價到最後一次對賬，一氣呵成。",
-      "items": [
+    "flow": {
+      "kicker": "由頭到尾一條線",
+      "title": "由報價出單到 Xero 對賬，全程零重複抄數。",
+      "lead": "由第一張報價到核數入帳，一條線行到底。冇嘢要抄兩次，亦都冇嘢要對兩次。",
+      "steps": [
         {
           "index": "01",
-          "title": "Dashboard",
-          "desc": "公司全局一頁掌握：營收、毛利、待辦應收、庫存值，即時刷新。"
+          "title": "報價",
+          "tag": "Ultimate PA + Commerce",
+          "body": "幾秒出到準確嘅 B2B 或網店報價，成本同毛利即時檢查。"
         },
         {
           "index": "02",
-          "title": "財務管理",
-          "desc": "AR／AP 帳齡、開票、催收、現金流預測，月底唔再係趕死線。"
+          "title": "出貨",
+          "tag": "Commerce + CRM",
+          "body": "一鍵由報價轉訂單——自動扣庫存、安排物流，CRM 同時記低客戶最新狀態。"
         },
         {
           "index": "03",
-          "title": "CRM",
-          "desc": "銷售管道、客戶主檔、聯絡紀錄集中管理，跟進唔會漏接。"
+          "title": "鎖定發票",
+          "tag": "Commerce → Finance",
+          "body": "確認後發票即時鎖定，單向推入 Finance，應收賬齡即時更新，零編輯衝突。"
         },
         {
           "index": "04",
-          "title": "庫存管理",
-          "desc": "多倉庫即時庫存，批次、序號、保質期追蹤，自動補貨提醒。"
-        },
-        {
-          "index": "05",
-          "title": "銷售與報價",
-          "desc": "拖拉式報價單、客戶線上簽署、一鍵轉訂單或發票。"
-        },
-        {
-          "index": "06",
-          "title": "人力資源",
-          "desc": "員工主檔、出勤、假期、薪酬一次過處理，連 MPF 都包。"
-        },
-        {
-          "index": "07",
-          "title": "自動化工作流",
-          "desc": "規則引擎接手重複工作：條件觸發、自動通知、API 串接。"
+          "title": "對賬",
+          "tag": "Finance ↔ Xero",
+          "body": "逾期收款自動排隊，乾淨可審核嘅紀錄直接同步至 Xero。"
         }
-      ],
-      "cta": "更多關於我哋嘅模組"
+      ]
     },
-    "work": {
-      "label": "精選案例",
-      "headline": "同一套系統，兩種行業的讀法。",
-      "lead": "流程可以通用，細節一定要貼住行業先做得成。以下兩條線，係 LegionOne 現時最熟的兩種做法。",
-      "items": [
+    "trust": {
+      "kicker": "低風險落地",
+      "title": "一個星期上線，你嘅會計師仍然係你嘅會計師。",
+      "lead": "我哋由你而家已經用緊嘅嘢入手——Excel、網店、Xero——係接駁入去，唔係推倒重來。",
+      "onboardingTitle": "7 日上線",
+      "onboarding": [
         {
           "index": "01",
-          "key": "trading",
-          "title": "貿易公司",
-          "role": "進出口貿易 · 供應鏈 · 庫存",
-          "desc": "由報價、訂單、船務到收款，每個狀態自己行。"
+          "title": "盤點",
+          "body": "檢視你現時嘅 Excel、網店同 Xero 設定"
         },
         {
           "index": "02",
-          "key": "professionalServices",
-          "title": "專業服務",
-          "role": "會計 · 法律 · 顧問",
-          "desc": "客戶、專案、時間、發票統一管理，合夥人共享一個視角。"
+          "title": "對應",
+          "body": "由 15+ 個香港行業模板起步"
+        },
+        {
+          "index": "03",
+          "title": "上線",
+          "body": "平均 7 日上線，按你實際流程調校"
         }
       ],
-      "cta": "睇全部案例"
+      "metricsTitle": "數字講話",
+      "metrics": [
+        "15+ 行業模板",
+        "行政時間減少 40%",
+        "50+ 合作夥伴",
+        "平均 7 日上線"
+      ],
+      "partnerTitle": "設計成同會計師共存，唔係同佢哋鬥。",
+      "partnerBody": "LegionOne 每日幫你將客戶報價、庫存同發票整理乾淨，並且將可審核紀錄直接推入 Xero。",
+      "partnerCta": "了解合作夥伴計劃 →"
     },
-    "pains": {
-      "label": "六大日常痛點",
-      "headline": "同一日工時，截然不同的結局。",
-      "lead": "六個香港老闆每天踩中的痛點，用 LegionOne 之後會怎樣。",
-      "painLabel": "現況",
-      "solutionLabel": "用 LegionOne 之後",
-      "rows": [
-        {
-          "number": "01",
-          "title": "工具四散",
-          "pain": "Excel、WhatsApp、銀行 App、CRM 各自為政，永遠對不上。",
-          "solution": "報價、訂單、發票、收款同一資料源，零人手對數。"
-        },
-        {
-          "number": "02",
-          "title": "客戶失聯",
-          "pain": "客戶資料散落於 4 個同事的私人 WhatsApp 名單。",
-          "solution": "客戶 360° 主檔，聯絡紀錄、報價、發票一鍵翻查。"
-        },
-        {
-          "number": "03",
-          "title": "月底趕數",
-          "pain": "對數動輒 3 日，毛利數字永遠是「大概」。",
-          "solution": "AR／AP 帳齡、即時毛利，月底一日內完成。"
-        },
-        {
-          "number": "04",
-          "title": "出差失聯",
-          "pain": "老闆出差，財務、跟單、倉存完全失聯。",
-          "solution": "雲端即時同步，手機、平板、桌面無縫銜接。"
-        },
-        {
-          "number": "05",
-          "title": "催收漏接",
-          "pain": "過期帳單無人跟，要逐個 WhatsApp 客人提醒。",
-          "solution": "AR 帳齡報表自動排催收清單，逾期七日內跟進率提升。"
-        },
-        {
-          "number": "06",
-          "title": "報表延遲",
-          "pain": "週報、月報要人手 Excel 整，老闆永遠看到「上週」數字。",
-          "solution": "Dashboard 即時刷新，今日成交、待辦應收一眼看清。"
-        }
-      ]
-    },
-    "day": {
-      "label": "一個交易日",
-      "headline": "一日之內，五個原本要對數的決定。",
-      "lead": "同一日工時，唔同做法，結果差一截。以下係 LegionOne 上，一間中小企由報價到對賬的完整動線。",
-      "steps": [
-        {
-          "number": "01",
-          "time": "09:00",
-          "title": "報價 — 一份就夠",
-          "desc": "客戶要貨，公司先在系統內拉齊成本、稅項同交期，出一份報價。改到第幾多次，都係同一個版本。",
-          "modules": [
-            "銷售與報價"
-          ]
-        },
-        {
-          "number": "02",
-          "time": "10:30",
-          "title": "訂單 — 一落，四邊同步",
-          "desc": "客戶確認，報價直接轉做訂單；庫存扣減、採購單開立、跟進事項同時寫入客戶主檔。",
-          "modules": [
-            "銷售與報價",
-            "庫存管理",
-            "CRM"
-          ]
-        },
-        {
-          "number": "03",
-          "time": "14:00",
-          "title": "發票 — 帳齡即時更新",
-          "desc": "發票由訂單開出，AR／AP 帳齡即時刷新，唔使再等埋月底先知道邊一筆未收。",
-          "modules": [
-            "財務管理"
-          ]
-        },
-        {
-          "number": "04",
-          "time": "16:00",
-          "title": "收款 — 催收自動排",
-          "desc": "帳齡報表自動排好催收清單跟進，現金流預測同步更新，唔使逐個 WhatsApp 客人提醒。",
-          "modules": [
-            "財務管理"
-          ]
-        },
-        {
-          "number": "05",
-          "time": "月結",
-          "title": "對賬 — 差異逐項標示",
-          "desc": "銀行月結匯入，帳目自動對，差異逐項標示；月底對數唔再係逐格核對 Excel。",
-          "modules": [
-            "財務管理",
-            "Dashboard"
-          ]
-        }
-      ]
-    },
-    "methodology": {
-      "kicker": "導入三步",
-      "headline": "唔叫你由零開始，亦唔叫你迁就系統。",
-      "lead": "上線唔係換一套軟件咁簡。我哋分三步做，每一步都係先睇你現況，再決定點改。",
-      "steps": [
-        {
-          "number": "01",
-          "title": "盤點現狀",
-          "desc": "先對一次你現時用緊嘅工具同流程，睇清楚邊度重複做、邊度對唔上。",
-          "tags": [
-            "流程盤點",
-            "工具整合"
-          ]
-        },
-        {
-          "number": "02",
-          "title": "配對模板",
-          "desc": "由行業模板起步，唔使由零開始逐個模組砌，逐項對返你實際點做。",
-          "tags": [
-            "行業模板",
-            "按需調整"
-          ]
-        },
-        {
-          "number": "03",
-          "title": "落地同優化",
-          "desc": "按你實際運作再調整流程同報表。系統要貼住你，唔係你迁就系統。",
-          "tags": [
-            "流程調整",
-            "報表優化"
-          ]
-        }
-      ]
-    },
-    "numbers": {
-      "label": "數據",
-      "headline": "數據說明一切。",
-      "stats": [
-        {
-          "value": "5",
-          "suffix": "+",
-          "label": "行業模板"
-        },
-        {
-          "value": "40",
-          "suffix": "%",
-          "label": "行政時間減省"
-        },
-        {
-          "value": "50",
-          "suffix": "+",
-          "label": "合作夥伴"
-        },
-        {
-          "value": "7",
-          "suffix": " 天",
-          "label": "平均上線時間"
-        }
-      ]
+    "final": {
+      "kicker": "由呢度開始",
+      "headline": "每個月慳返三個通宵對數的夜晚。",
+      "sub": "預約 15 分鐘真人示範，直接睇 3 大板塊 ＋ Ultimate PA 如何配合香港公司運作及對接 Xero。",
+      "primaryCta": "預約 15 分鐘免費示範",
+      "secondaryCta": "WhatsApp 聯絡我們"
     },
     "security": {
       "label": "企業級資訊安全",
@@ -469,19 +360,6 @@
           "desc": "網絡安全認證"
         }
       ]
-    },
-    "partner": {
-      "label": "合作夥伴",
-      "headline": "同 LegionOne 一起行落去。",
-      "sub": "會計師事務所、ERP 顧問、IT 公司 — 與我們一起服務香港中小企。",
-      "cta": "了解合作模式"
-    },
-    "final": {
-      "label": "開始使用",
-      "headline": "用 LegionOne，少對三晚 Excel。",
-      "sub": "免費 15 分鐘示範，親眼看看能否省下你每個月底的加班。",
-      "primaryCta": "預約免費示範",
-      "secondaryCta": "聯絡我們"
     }
   },
   "product": {

@@ -48,7 +48,7 @@ export function LogoMark({
       aria-hidden
       role="presentation"
     >
-      <g fill-rule="evenodd">
+      <g fillRule="evenodd">
         <g fill={facetFill}>
           <path d={FACET_A} />
           <path d={FACET_B} />
