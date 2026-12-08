@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { setRequestLocale, getMessages } from "next-intl/server";
 import { NextIntlClientProvider } from "next-intl";
 import { Suspense } from "react";
-import { Poppins, Noto_Sans_TC } from "next/font/google";
+import { Poppins } from "next/font/google";
 import { GlobalNav } from "@/components/chrome/GlobalNav";
 import { Footer } from "@/components/chrome/Footer";
 import { FloatingStickyBar } from "@/components/chrome/FloatingStickyBar";
@@ -17,19 +17,19 @@ import "../globals.css";
  * Poppins stands in for Gilroy, which is a commercial licence we do not
  * bundle. The brand slot `--font-brand` is left free so dropping in the
  * licensed woff2 files is a one-line swap with no other change.
+ *
+ * Chinese is deliberately NOT webfonted. A Traditional Chinese face is
+ * split into dozens of unicode-range subsets, and the Chinese homepage
+ * needed 22 of them — 1.4MB before a single word was painted. The system
+ * CJK faces (PingFang TC on Apple platforms, Microsoft JhengHei on
+ * Windows, Noto Sans CJK on Android) are already on the visitor's device,
+ * so they cost nothing, paint immediately and never shift the layout.
  */
 const poppins = Poppins({
   subsets: ["latin"],
   display: "swap",
   weight: ["300", "400", "500", "600"],
   variable: "--font-poppins",
-});
-
-const notoSansTC = Noto_Sans_TC({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-noto-tc",
-  weight: ["300", "400", "500", "600", "700"],
 });
 
 export function generateStaticParams() {
@@ -86,10 +86,7 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html
-      lang={locale}
-      className={`${poppins.variable} ${notoSansTC.variable}`}
-    >
+    <html lang={locale} className={poppins.variable}>
       <body className="min-h-screen bg-canvas text-ink antialiased">
         <a href="#main" className="skip-link">
           {locale === "zh-HK" ? "跳至主要內容" : "Skip to main content"}

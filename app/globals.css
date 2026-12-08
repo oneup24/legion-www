@@ -67,10 +67,21 @@
   /* ---- typefaces ----
      Gilroy is a commercial licence and is not bundled. The brand slot
      `--font-brand` is kept in place so dropping in Gilroy woff2 files is a
-     one-line change; Poppins is the stand-in until then. */
-  --font-display: var(--font-brand, var(--font-poppins)), "Noto Sans TC",
+     one-line change; Poppins is the stand-in until then.
+
+     Chinese is served from the device, not from a webfont. A Traditional
+     Chinese face is split into dozens of unicode-range subsets and the
+     Chinese homepage was pulling 22 of them — 1.4MB, and the text still
+     painted late and shifted the layout afterwards. Every platform already
+     ships a Chinese face: PingFang on Apple, Microsoft JhengHei on
+     Windows, Noto Sans CJK on Android. Those are named ahead of the
+     generic fallbacks so the face is the same everywhere rather than
+     whatever the browser picks. */
+  --font-display: var(--font-brand, var(--font-poppins)), "PingFang TC",
+    "PingFang HK", "Microsoft JhengHei", "Noto Sans CJK TC", "Noto Sans TC",
     system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-body: var(--font-brand, var(--font-poppins)), "Noto Sans TC",
+  --font-body: var(--font-brand, var(--font-poppins)), "PingFang TC",
+    "PingFang HK", "Microsoft JhengHei", "Noto Sans CJK TC", "Noto Sans TC",
     system-ui, -apple-system, "Segoe UI", sans-serif;
 
   /* ---- radius ---- */
