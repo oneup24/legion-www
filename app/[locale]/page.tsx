@@ -1,4 +1,5 @@
 import { Hero } from "@/components/sections/home/Hero";
+import { Frontline } from "@/components/sections/home/Frontline";
 import { Pillars } from "@/components/sections/home/Pillars";
 import { UltimatePA } from "@/components/sections/home/UltimatePA";
 import { FlowStrip } from "@/components/sections/home/FlowStrip";
@@ -19,15 +20,16 @@ export async function generateMetadata({
 }
 
 /**
- * Homepage — the "3+1 architecture", six sections, one scroll.
+ * Homepage — seven sections, one scroll.
  *
- *   hero and trust bar → the three pillars (one tab at a time) →
- *   Ultimate PA (the dark band) → the end-to-end thread → adoption and
- *   trust → the closing call
+ *   hero and trust bar → why the front line will use it → the three pillars
+ *   (one tab at a time) → Ultimate PA (the dark band) → the end-to-end
+ *   thread → adoption and trust → the closing call
  *
- * The previous homepage ran sixteen sections and repeated the same module
- * list four times over. The point of the new one is that a visitor should
- * be able to say what LegionOne is after five seconds.
+ * The page is written for a Hong Kong owner who arrived from an ad: it
+ * opens on the pain (the evenings spent on Excel), answers the objection
+ * that stops every adoption ("my staff won't key data in"), and only then
+ * explains the three pillars and the AI on top of them.
  */
 export default async function HomePage({
   params,
@@ -42,6 +44,7 @@ export default async function HomePage({
     <>
       <JsonLdScript data={organizationJsonLd(locale as SeoLocale)} />
       <Hero />
+      <Frontline />
       <Pillars />
       <UltimatePA />
       <FlowStrip />

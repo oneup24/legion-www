@@ -12,7 +12,7 @@ type Step = {
 };
 
 /**
- * Section 4 — the end-to-end thread.
+ * Section 5 — the end-to-end thread.
  *
  * This replaces the old "6 pains" and "one working day" pair: two long
  * sections that described the problem twice. One strip, four steps, and the
@@ -33,7 +33,7 @@ export function FlowStrip() {
     <SectionShell tone="surface">
       <div className="shell section-y-page">
         <SectionHeader
-          index="03"
+          index="04"
           kicker={t("kicker")}
           title={t("title")}
           lead={t("lead")}

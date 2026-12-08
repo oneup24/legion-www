@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PAGE_SEO, type PageKey, type SeoLocale } from "./pages";
 import { assetUrl, localeUrl } from "./site";
+import { routing } from "@/lib/i18n/config";
 
 export { assetUrl, SITE_URL, localeUrl } from "./site";
 
@@ -11,7 +12,7 @@ const OG_LOCALE: Record<SeoLocale, string> = {
 
 export function buildMetadata(
   key: PageKey,
-  locale: SeoLocale = "en",
+  locale: SeoLocale = routing.defaultLocale,
 ): Metadata {
   const entry = PAGE_SEO[key];
   const copy = entry[locale] ?? entry.en;
@@ -55,5 +56,5 @@ export function buildMetadata(
 
 export const SITE_DEFAULTS = {
   title: "LegionOne",
-  description: PAGE_SEO.home.en.description,
+  description: PAGE_SEO.home[routing.defaultLocale].description,
 };

@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 /**
- * Post-build: flatten static export so the default locale (English) lives at
- * the project root, with /zh-HK/ kept for the Hong Kong Chinese version.
- * Required because next-intl's `localePrefix: "as-needed"` URL rewriting
- * relies on middleware, which is not available in static export mode.
+ * Post-build: flatten static export so the default locale (Traditional
+ * Chinese) lives at the project root, with /en/ kept for the English
+ * version. Required because next-intl's `localePrefix: "as-needed"` URL
+ * rewriting relies on middleware, which is not available in static export
+ * mode.
  *
  * Without this, GitHub Pages would serve the home at
- *   oneup24.github.io/legion-www/en/
+ *   oneup24.github.io/legion-www/zh-HK/
  * instead of
  *   oneup24.github.io/legion-www/
  *
@@ -20,7 +21,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 
 const OUT = "out";
-const DEFAULT_LOCALE = "en";
+const DEFAULT_LOCALE = "zh-HK";
 
 /**
  * Copy src into dest, merging directories instead of nesting them.
@@ -46,7 +47,7 @@ async function copyInto(src, dest) {
 async function promote404() {
   const targets = [
     { dir: OUT, label: "root" },
-    { dir: join(OUT, "zh-HK"), label: "zh-HK" },
+    { dir: join(OUT, "en"), label: "en" },
   ];
 
   for (const { dir, label } of targets) {

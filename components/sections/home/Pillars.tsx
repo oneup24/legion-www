@@ -61,7 +61,7 @@ type Tab =
   | (TabBase & { key: "finance"; mockup: FinanceMockup });
 
 /**
- * Section 2 — the three pillars, one panel at a time.
+ * Section 3 — the three pillars, one panel at a time.
  *
  * The old homepage showed the same seven modules four times over. Here each
  * pillar gets one tab and one panel, so the visitor reads a single idea
@@ -121,7 +121,7 @@ export function Pillars() {
     <SectionShell tone="paper" id="pillars">
       <div className="shell section-y-page scroll-mt-20">
         <SectionHeader
-          index="01"
+          index="02"
           kicker={t("kicker")}
           title={t("title")}
           lead={t("lead")}
@@ -149,7 +149,7 @@ export function Pillars() {
                 tabIndex={selected ? 0 : -1}
                 onClick={() => select(index)}
                 onKeyDown={onKeyDown}
-                className={`scroll-mt-24 rounded-card border px-5 py-4 text-left transition-colors ${
+                className={`rounded-card border px-5 py-4 text-left transition-colors ${
                   selected
                     ? "border-accent bg-accent-tint"
                     : "border-line bg-white hover:border-line-strong"

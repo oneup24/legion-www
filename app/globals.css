@@ -99,9 +99,15 @@ body {
 }
 
 /* Smooth anchor jumps between homepage sections. The reduced-motion block
-   below turns this back off for visitors who ask for it. */
+   below turns this back off for visitors who ask for it.
+
+   The nav is fixed 68px tall, so an anchored section has to clear it —
+   otherwise the section label lands underneath the nav. The padding is on
+   the root scroller so every fragment target on the site is covered,
+   rather than only the sections that happen to set their own offset. */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 
 * {
@@ -234,9 +240,19 @@ a {
   font-weight: 600;
 }
 
-/* The homepage hero carries a long Chinese sentence where the English one
-   carries a short one, so the CJK size comes down a step to keep the
-   headline to three lines and the architecture diagram above the fold. */
+/* The homepage hero carries a long sentence in both languages — the English
+   one is a full clause rather than a slogan — so the display size comes down
+   a step to keep the headline to three or four lines and the architecture
+   diagram above the fold.
+
+   `.hero-h1` sits on the homepage hero only, so the interior page heroes
+   keep the full display-hero size. The rule has to come after
+   `.t-display-hero` in the file: both are single-class selectors, so the
+   later one wins. */
+.hero-h1 {
+  font-size: clamp(32px, 4.2vw, 54px);
+}
+
 :lang(zh-HK) .hero-h1 {
   font-size: clamp(30px, 4.1vw, 52px);
 }
@@ -294,7 +310,7 @@ a {
   }
 }
 
-/* The homepage is a single scroll of six blocks, so it runs a tighter
+/* The homepage is a single scroll of seven blocks, so it runs a tighter
    rhythm than the interior pages: 104px of padding on both sides of every
    section left ~210px of white between two blocks, which read as a gap
    rather than as breathing room. */

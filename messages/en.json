@@ -14,7 +14,7 @@
     "productCommerce": "Commerce",
     "productFinance": "Finance (Xero Sync)",
     "productUltimatePa": "Ultimate PA",
-    "productCrmBlurb": "Clients, staff and partners",
+    "productCrmBlurb": "Clients and suppliers",
     "productCommerceBlurb": "E-shop and B2B trade",
     "productFinanceBlurb": "Cash flow, one-way to Xero",
     "productUltimatePaBlurb": "Your AI across all three",
@@ -22,7 +22,7 @@
     "switchLanguage": "Switch to {lang}"
   },
   "footer": {
-    "tagline": "PEOPLE. SYSTEM. PROGRESS.",
+    "tagline": "No more evenings with Excel",
     "company": "Company",
     "product": "Product",
     "legal": "Legal",
@@ -42,19 +42,19 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "PEOPLE. SYSTEM. PROGRESS. · BUILT FOR HONG KONG SMES",
-      "h1": "One system. Three pillars. One AI that runs it with you.",
-      "sub": "Unify CRM, Commerce (B2B trading & e-shop), and Finance on one source of truth — then add your Ultimate PA to issue quotations, check stock, and track cash flow across every team.",
-      "primaryCta": "Book a free 15-min demo",
-      "secondaryCta": "See how 3+1 works",
+      "eyebrow": "ZERO-FRICTION AI OPS & CASHFLOW ASSISTANT · BUILT FOR HK SMEs",
+      "h1": "Three fewer evenings with Excel. One AI assistant to handle orders, stock, and Xero sync.",
+      "sub": "Nobody has to change how they work. Your team keeps chatting on WhatsApp, your accountant keeps Xero — the AI does the data entry, stock deduction and sync in the background.",
+      "primaryCta": "WhatsApp us for a 15-min live demo",
+      "secondaryCta": "See how it works",
       "trust": [
-        "Works seamlessly with Xero",
-        "AWS Hong Kong",
-        "ISO 27001 Certified",
+        "AWS Hong Kong hosting",
+        "One-way Xero sync",
+        "AI drafts, you approve",
         "Go live in 7 days"
       ],
       "visual": {
-        "caption": "One source of truth. Three pillars. One AI above them all.",
+        "caption": "Three pillars. One set of numbers. One AI on top.",
         "crm": "CRM",
         "commerce": "Commerce",
         "finance": "Finance",
@@ -73,12 +73,12 @@
           "key": "crm",
           "index": "01",
           "label": "CRM",
-          "title": "Every person in your business",
-          "promise": "One unified people depot for every relationship driving your company.",
+          "title": "Clients and suppliers — not lost WhatsApp chats",
+          "promise": "Every client and supplier relationship in one file.",
           "bullets": [
-            "360° sales client records, pipeline history, and team handoffs in one search.",
-            "Internal HR records, attendance, leave, and staff profiles alongside client ops.",
-            "External partner & supplier directories — zero data lost in personal WhatsApp chats."
+            "360° client records, order history and handovers — one search finds it.",
+            "Every quote carries a next step and an owner, so follow-ups stop slipping.",
+            "Supplier directories and pricing history in one place, not scattered through personal WhatsApp chats."
           ],
           "connect": "Every quotation and order starts with a person on the other side.",
           "mockup": {
@@ -294,8 +294,8 @@
         {
           "index": "04",
           "title": "Reconcile",
-          "tag": "Finance ↔ Xero",
-          "body": "Overdue collections queue automatically while clean, audit-ready entries sync straight to Xero."
+          "tag": "Finance → Xero",
+          "body": "One-way push of clean records into Xero — your accountant's adjustments are never overwritten. Overdue collections queue automatically."
         }
       ]
     },
@@ -313,7 +313,7 @@
         {
           "index": "02",
           "title": "Match",
-          "body": "Start from 15+ Hong Kong industry templates"
+          "body": "Matched to your trade and your current setup"
         },
         {
           "index": "03",
@@ -321,32 +321,22 @@
           "body": "Live in 7 days on average, tuned to your workflow"
         }
       ],
-      "metricsTitle": "By the numbers",
-      "metrics": [
-        "15+ Industry Templates",
-        "40% Less Admin Time",
-        "50+ Partners",
-        "7 Days Avg. Go-Live"
-      ],
       "partnerTitle": "Built to work with your accountant, not fight them.",
       "partnerBody": "LegionOne keeps your clients' quotes, stock, and invoices clean every day — and pushes audit-ready records straight into Xero.",
       "partnerCta": "Explore Partner Program →"
     },
     "final": {
       "kicker": "START HERE",
-      "headline": "Three fewer evenings with Excel. One Ultimate PA on your side.",
-      "sub": "Book a free 15-minute live demo using a real Hong Kong workflow — including 1-click Xero sync.",
-      "primaryCta": "Book a free 15-min demo",
-      "secondaryCta": "WhatsApp Us"
+      "headline": "No more evenings with Excel. See one of your own orders run through to Xero in 15 minutes.",
+      "sub": "We are a Hong Kong team — the demo runs on real documents from your trade.",
+      "supportNote": "Practical support from a Hong Kong team: we start from the Excel, WhatsApp and Xero you already run.",
+      "primaryCta": "Book a 15-minute live demo",
+      "secondaryCta": "WhatsApp us now"
     },
     "security": {
       "label": "Enterprise security",
       "headline": "Enterprise-grade security, built into the architecture.",
       "items": [
-        {
-          "label": "ISO 27001",
-          "desc": "Information security management"
-        },
         {
           "label": "GDPR Ready",
           "desc": "Privacy compliance"
@@ -354,10 +344,28 @@
         {
           "label": "AWS Hong Kong",
           "desc": "Local data centre"
+        }
+      ]
+    },
+    "frontline": {
+      "kicker": "NO NEW HABITS FOR THE FRONT LINE",
+      "title": "Why would your staff actually use it? Because they don't have to change anything.",
+      "lead": "Your team keeps chatting on WhatsApp, the driver keeps photographing the handwritten delivery note, and the cashier still drops in a PDF. The AI does the data entry; you approve.",
+      "steps": [
+        {
+          "index": "01",
+          "title": "Keep working as usual",
+          "body": "Sales keep chatting on WhatsApp, drivers photograph the handwritten delivery note, and the cashier still drops in a PDF. Same workflow, nothing new to learn."
         },
         {
-          "label": "Cyber Trust Mark",
-          "desc": "Cybersecurity certification"
+          "index": "02",
+          "title": "The AI does the data entry",
+          "body": "Ultimate PA splits out the items, quantities and prices, drafts the quotation or invoice, and reserves the stock before you look at it."
+        },
+        {
+          "index": "03",
+          "title": "You tap once to approve",
+          "body": "Check it, tap once, and it pushes one-way into Xero. AI drafts, you approve."
         }
       ]
     }
@@ -915,9 +923,9 @@
   "security": {
     "kicker": "Security",
     "headline": "Enterprise-grade security, built into the architecture.",
-    "sub": "Four certifications covering information security management, privacy compliance, a local data centre and cybersecurity.",
-    "badgesKicker": "Four certifications",
-    "badgesTitle": "The four we hold.",
+    "sub": "Privacy compliance, data that stays in Hong Kong, and a one-way push into Xero — we only claim what we can show you on the website.",
+    "badgesKicker": "Data security",
+    "badgesTitle": "How we look after your data.",
     "dataKicker": "Data residency",
     "dataTitle": "Your data stays in Hong Kong.",
     "dataBody": "By default in the AWS Hong Kong region; the Enterprise plan can also run on a private cloud.",

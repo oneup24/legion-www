@@ -14,7 +14,7 @@
     "productCommerce": "Commerce",
     "productFinance": "Finance（Xero 對接）",
     "productUltimatePa": "Ultimate PA",
-    "productCrmBlurb": "客戶、員工與夥伴",
+    "productCrmBlurb": "客戶同供應商",
     "productCommerceBlurb": "網店與 B2B 貿易",
     "productFinanceBlurb": "資金出入，單向對接 Xero",
     "productUltimatePaBlurb": "三板塊之上的 AI",
@@ -22,7 +22,7 @@
     "switchLanguage": "切換至{lang}"
   },
   "footer": {
-    "tagline": "PEOPLE. SYSTEM. PROGRESS.",
+    "tagline": "唔使再對 Excel",
     "company": "公司",
     "product": "產品",
     "legal": "法律",
@@ -42,19 +42,19 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "PEOPLE. SYSTEM. PROGRESS. · 專為香港中小企打造的一站式營運引擎",
-      "h1": "一套系統，管好人、單、錢。再配一位幫你落手做生意的 AI 私人助理。",
-      "sub": "將 CRM 客戶與人事、Commerce 網店及貿易進銷存、Finance 資金進出打通成同一組數據；配搭頂層 Ultimate PA，幫老闆實時掌控全局，直接指令系統出單跟進。",
-      "primaryCta": "預約 15 分鐘免費示範",
-      "secondaryCta": "了解 3+1 系統架構",
+      "eyebrow": "零摩擦 AI 營運同對數助手 · 專為香港中小企",
+      "h1": "每星期慳返 3 晚對 Excel。用 AI 幫你自動跟單、扣倉、推數入 Xero。",
+      "sub": "唔使改你同事習慣——WhatsApp 繼續傾單，Excel 繼續做數，你嘅會計師繼續用 Xero。AI 喺背後自動執數、扣倉同推數。",
+      "primaryCta": "WhatsApp 預約 15 分鐘實測",
+      "secondaryCta": "睇下點運作",
       "trust": [
-        "無縫對接 Xero",
-        "AWS 香港區",
-        "ISO 27001 認證",
-        "7 天上線"
+        "AWS 香港伺服器託管",
+        "支援 Xero 單向對接",
+        "AI 草擬・老闆批核",
+        "7 日極速上線"
       ],
       "visual": {
-        "caption": "一套數據，三大板塊，上面再加一個 AI。",
+        "caption": "三大板塊，一套數字，上面再加一個 AI。",
         "crm": "CRM",
         "commerce": "Commerce",
         "finance": "Finance",
@@ -73,12 +73,12 @@
           "key": "crm",
           "index": "01",
           "label": "CRM",
-          "title": "管人：客戶、員工與夥伴",
-          "promise": "所有與「人」相關的關係，歸入同一個底層資料庫。",
+          "title": "管客同供應商：唔好再靠 WhatsApp 記憶",
+          "promise": "所有客戶同供應商關係，集中喺一個檔案度。",
           "bullets": [
             "360° 客戶檔案、跟單歷史同交接紀錄，一個搜尋就搵到。",
-            "內部人事檔案、考勤、假期同員工資料，同客戶營運一齊管理。",
-            "外部夥伴同供應商名錄——資料唔再冇咗喺私人 WhatsApp 對話入面。"
+            "每張單都有下一步同負責人，跟單唔會再漏。",
+            "供應商名單同報價紀錄集中管理，唔再冇咗喺私人 WhatsApp 對話入面。"
           ],
           "connect": "每一張報價、每一張訂單，都由另一邊嘅一個人開始。",
           "mockup": {
@@ -87,7 +87,7 @@
             "tierLabel": "級別",
             "tier": "A — VIP",
             "repLabel": "負責人",
-            "rep": "Ken Lam",
+            "rep": "林志遠",
             "quotationsTitle": "報價單",
             "quotations": [
               "QT-2026-0142 · HK$264,000",
@@ -167,7 +167,7 @@
     },
     "ultimatePa": {
       "kicker": "額外增值頂層大腦 · 橫跨三大板塊的 AI 執行引擎",
-      "title": "你的 Ultimate PA：睇晒「人、單、錢」，仲幫你直接落手出單。",
+      "title": "你的 Ultimate PA：睇晒「客、單、錢」，仲幫你直接落手出單。",
       "sub": "單獨使用加速日常出單；集齊三大板塊，一句日常對話即刻打通全公司數據。AI 負責草擬執行，最終審批權永遠歸你。",
       "connectedLabel": "已連接",
       "pillars": [
@@ -190,7 +190,7 @@
             "rows": [
               {
                 "tag": "CRM",
-                "headline": "客戶負責人：Ken Lam",
+                "headline": "客戶負責人：林志遠",
                 "meta": "上次接觸：6 日前"
               },
               {
@@ -202,7 +202,7 @@
             "tiles": [],
             "actions": [
               "溫柔提示付款",
-              "指派工作俾 Ken",
+              "指派工作俾林志遠",
               "草擬補貨訂單"
             ]
           }
@@ -294,8 +294,8 @@
         {
           "index": "04",
           "title": "對賬",
-          "tag": "Finance ↔ Xero",
-          "body": "逾期收款自動排隊，乾淨可審核嘅紀錄直接同步至 Xero。"
+          "tag": "Finance → Xero",
+          "body": "單向推送乾淨帳目入 Xero，絕不覆蓋會計師嘅帳目調整；逾期收款自動排隊。"
         }
       ]
     },
@@ -313,7 +313,7 @@
         {
           "index": "02",
           "title": "對應",
-          "body": "由 15+ 個香港行業模板起步"
+          "body": "按你行業同現有流程配對"
         },
         {
           "index": "03",
@@ -321,32 +321,22 @@
           "body": "平均 7 日上線，按你實際流程調校"
         }
       ],
-      "metricsTitle": "數字講話",
-      "metrics": [
-        "15+ 行業模板",
-        "行政時間減少 40%",
-        "50+ 合作夥伴",
-        "平均 7 日上線"
-      ],
       "partnerTitle": "設計成同會計師共存，唔係同佢哋鬥。",
       "partnerBody": "LegionOne 每日幫你將客戶報價、庫存同發票整理乾淨，並且將可審核紀錄直接推入 Xero。",
       "partnerCta": "了解合作夥伴計劃 →"
     },
     "final": {
       "kicker": "由呢度開始",
-      "headline": "每個月慳返三個通宵對數的夜晚。",
-      "sub": "預約 15 分鐘真人示範，直接睇 3 大板塊 ＋ Ultimate PA 如何配合香港公司運作及對接 Xero。",
-      "primaryCta": "預約 15 分鐘免費示範",
-      "secondaryCta": "WhatsApp 聯絡我們"
+      "headline": "唔使再對 Excel。15 分鐘就見到你張單點跑入 Xero。",
+      "sub": "我哋係香港團隊，示範直接用你行業嘅真實單據做。",
+      "supportNote": "香港團隊實戰支援：由你現時嘅 Excel、WhatsApp 同 Xero 起步，幫你對一次真實流程。",
+      "primaryCta": "預約 15 分鐘實機 Demo",
+      "secondaryCta": "WhatsApp 即時查詢"
     },
     "security": {
       "label": "企業級資訊安全",
       "headline": "企業級資訊安全，由架構開始。",
       "items": [
-        {
-          "label": "ISO 27001",
-          "desc": "資訊安全管理"
-        },
         {
           "label": "GDPR Ready",
           "desc": "私隱合規"
@@ -354,10 +344,28 @@
         {
           "label": "AWS Hong Kong",
           "desc": "本港資料中心"
+        }
+      ]
+    },
+    "frontline": {
+      "kicker": "前線唔使改習慣",
+      "title": "點解前線肯用？因為佢哋乜都唔使變。",
+      "lead": "你嘅同事繼續喺 WhatsApp 傾單，司機照舊影低手寫送貨單，收銀照舊掟份 PDF 單據入去。AI 自動執數，你逐項批核。",
+      "steps": [
+        {
+          "index": "01",
+          "title": "照舊做嘢",
+          "body": "銷售繼續喺 WhatsApp 傾單，司機影低手寫送貨單，收銀掟份 PDF 單據入去——流程一模一樣，唔使學新系統。"
         },
         {
-          "label": "Cyber Trust Mark",
-          "desc": "網絡安全認證"
+          "index": "02",
+          "title": "AI 自動執數",
+          "body": "Ultimate PA 自動拆解貨品、數量同價錢，生成報價單或發票草稿，並預先扣好庫存。"
+        },
+        {
+          "index": "03",
+          "title": "老闆一撳批核",
+          "body": "確認無誤，一鍵過數並單向同步去 Xero。AI 草擬，老闆批核。"
         }
       ]
     }
@@ -915,9 +923,9 @@
   "security": {
     "kicker": "資訊安全",
     "headline": "企業級資訊安全，由架構開始。",
-    "sub": "四項認證，涵蓋資訊安全管理、私隱合規、本港資料中心與網絡安全。",
-    "badgesKicker": "四項認證",
-    "badgesTitle": "我們持有的四張牌照。",
+    "sub": "私隱合規、資料留喺香港、單向對接 Xero——我哋只喺 website 講得出口嘅範圍內承諾。",
+    "badgesKicker": "資料安全",
+    "badgesTitle": "我哋點樣守住你嘅資料。",
     "dataKicker": "資料存放",
     "dataTitle": "資料留在香港。",
     "dataBody": "預設為香港 AWS 區域，Enterprise 方案可選私有雲。",

@@ -14,10 +14,10 @@ import { withBasePath } from "@/lib/seo/site";
  * where there is no router to switch locales with.
  *
  * The hrefs are built from the locale-stripped path, which next-intl's
- * `usePathname()` returns. English is the default locale and carries no
- * prefix ("as-needed"), so it lives at the root while the Hong Kong Chinese
- * version lives under /zh-HK. Both shapes hold in the dev server and in the
- * static export alike.
+ * `usePathname()` returns. Traditional Chinese is the default locale and
+ * carries no prefix ("as-needed"), so it lives at the root while English
+ * lives under /en. Both shapes hold in the dev server and in the static
+ * export alike.
  */
 export function LocaleToggle({ className = "" }: { className?: string }) {
   const locale = useLocale();
@@ -25,7 +25,7 @@ export function LocaleToggle({ className = "" }: { className?: string }) {
   const t = useTranslations("nav");
 
   const path = pathname === "/" ? "" : pathname;
-  const isEnglish = locale === routing.defaultLocale;
+  const isEnglish = locale === "en";
 
   const currentLabel = isEnglish ? "EN" : "繁";
   const targetLabel = isEnglish ? "繁" : "EN";
@@ -34,8 +34,12 @@ export function LocaleToggle({ className = "" }: { className?: string }) {
   // so it is normalised before the slash is added back.
   const clean = path.replace(/\/+$/, "");
   const target = clean ? `${clean}/` : "/";
-  const href = withBasePath(isEnglish ? `/zh-HK${target}` : target);
   const targetLocale = isEnglish ? "zh-HK" : "en";
+  // Only the default locale is served from the root; the other one carries
+  // its prefix.
+  const href = withBasePath(
+    targetLocale === routing.defaultLocale ? target : `/${targetLocale}${target}`,
+  );
 
   return (
     <div

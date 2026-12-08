@@ -3,9 +3,9 @@
 import * as React from "react";
 import { Check } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { useBookDemo } from "@/components/chrome/useBookDemo";
 import { ArchitectureMap } from "@/components/brand/mockups/ArchitectureMap";
 import { HexField, HexOutline } from "@/components/brand/Hex";
+import { whatsappUrl } from "@/lib/contact";
 
 /**
  * Section 1 — hero and trust bar.
@@ -15,10 +15,14 @@ import { HexField, HexOutline } from "@/components/brand/Hex";
  * screenshots. All three are gone: the page opens on one clear statement,
  * the 3+1 diagram says what the product is, and the visitor's next move is
  * a button rather than a carousel control.
+ *
+ * The first call to action is WhatsApp, not a form. A Hong Kong owner
+ * reached through an ad answers a message faster than they fill in a form,
+ * and the demo booking stays one click away in the nav and the closing
+ * band.
  */
 export function Hero() {
   const t = useTranslations("home.hero");
-  const { setOpen: setBookOpen, setSource } = useBookDemo();
   const trust = t.raw("trust") as string[];
 
   return (
@@ -46,18 +50,16 @@ export function Hero() {
           <p className="mt-6 t-lead max-w-xl text-ink-muted">{t("sub")}</p>
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
-            <button
-              type="button"
-              onClick={() => {
-                setSource("hero");
-                setBookOpen(true);
-              }}
-              data-cta-id="hero_book_demo"
+            <a
+              href={whatsappUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta-id="hero_whatsapp"
               className="btn btn-accent"
             >
               {t("primaryCta")}
-            </button>
-            <a href="#pillars" className="btn btn-ghost">
+            </a>
+            <a href="#frontline" className="btn btn-ghost">
               {t("secondaryCta")}
             </a>
           </div>

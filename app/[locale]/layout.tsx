@@ -42,13 +42,18 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  // The default locale is served from the root; the other one carries its
+  // prefix. Derived from the routing config so the two can never drift.
+  const segment = (code: string) =>
+    code === routing.defaultLocale ? "" : code;
+
   return {
     metadataBase: new URL(SITE_URL),
     alternates: {
-      canonical: `/${locale === routing.defaultLocale ? "" : locale}`,
+      canonical: `/${segment(locale)}`,
       languages: {
-        en: "/",
-        "zh-HK": "/zh-HK",
+        en: `/${segment("en")}`,
+        "zh-HK": `/${segment("zh-HK")}`,
       },
     },
     icons: {

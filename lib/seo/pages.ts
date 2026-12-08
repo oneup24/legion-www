@@ -52,14 +52,14 @@ export const PAGE_SEO: Record<PageKey, Entry> = {
     priority: 1.0,
     changeFrequency: "weekly",
     en: {
-      title: "One system. Every team. The same numbers.",
+      title: "Three fewer evenings with Excel. One AI for orders, stock and Xero.",
       description:
-        "The ERP + CRM platform built for Hong Kong SMEs. One system for revenue, finance, customers and inventory.",
+        "AI ops and cashflow assistant for Hong Kong SMEs. It handles orders, stock, chasing invoices and one-way Xero sync — without changing how your team works.",
     },
     "zh-HK": {
-      title: "少數精銳，全力出擊",
+      title: "慳返每個星期三晚對 Excel",
       description:
-        "為香港中小企而設的 ERP + CRM 平台。一個系統，統一營收、財務、客戶與庫存。15 分鐘免費示範。",
+        "專幫香港中小企嘅 AI 營運同對數助手：自動跟單、扣倉、追數，單向同步 Xero，唔使改你同事習慣。15 分鐘真人示範。",
     },
   },
   product: {
@@ -117,12 +117,12 @@ export const PAGE_SEO: Record<PageKey, Entry> = {
     en: {
       title: "Enterprise-grade security, built into the architecture",
       description:
-        "ISO 27001, GDPR Ready, AWS Hong Kong and Cyber Trust Mark. Your data stays in Hong Kong.",
+        "GDPR Ready, hosted in AWS Hong Kong. Your data stays in Hong Kong, and records only ever flow one way into Xero.",
     },
     "zh-HK": {
       title: "企業級資訊安全，由架構開始",
       description:
-        "ISO 27001、GDPR Ready、AWS Hong Kong、Cyber Trust Mark 四項認證，資料留在香港。",
+        "GDPR Ready，資料託管喺 AWS 香港區；帳目只會單向流入 Xero，資料留在香港。",
     },
   },
   useCases: {

@@ -21,22 +21,23 @@ const ROUTES = [
   "/privacy/",
   "/terms/",
   "/book/",
-  "/zh-HK/",
-  "/zh-HK/product/",
-  "/zh-HK/pricing/",
-  "/zh-HK/about/",
-  "/zh-HK/security/",
-  "/zh-HK/use-cases/",
-  "/zh-HK/use-cases/trading/",
-  "/zh-HK/use-cases/professional-services/",
-  "/zh-HK/partners/",
-  "/zh-HK/contact/",
-  "/zh-HK/privacy/",
-  "/zh-HK/terms/",
+  "/en/",
+  "/en/book/",
+  "/en/product/",
+  "/en/pricing/",
+  "/en/about/",
+  "/en/security/",
+  "/en/use-cases/",
+  "/en/use-cases/trading/",
+  "/en/use-cases/professional-services/",
+  "/en/partners/",
+  "/en/contact/",
+  "/en/privacy/",
+  "/en/terms/",
 ];
 
 async function openTab(url) {
-  const res = await fetch(`http://127.0.0.1:${port}/json/new?about:blank`, {
+  const res = await fetch(`http://localhost:${port}/json/new?about:blank`, {
     method: "PUT",
   });
   const target = await res.json();

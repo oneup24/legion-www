@@ -1,12 +1,12 @@
 # LegionOne Marketing Site
 
-Next.js 15 (App Router) + TypeScript + Tailwind v4 marketing site for LegionOne. zh-HK primary, EN scaffolded.
+Next.js 15 (App Router) + TypeScript + Tailwind v4 marketing site for LegionOne. zh-HK primary at the root, EN under `/en/`.
 
 ## Stack
 
 - Next.js 15 App Router, React 19, TypeScript strict
 - Tailwind CSS v4 (CSS variables via `@theme`)
-- `next-intl` for i18n (`zh-HK` shippable, `en` empty scaffolding)
+- `next-intl` for i18n (`zh-HK` is the default locale, served from the root; `en` under `/en/`)
 - Radix UI primitives (Dialog)
 - framer-motion for scroll animations (gated by `prefers-reduced-motion`)
 - Resend + Google Sheets for lead capture
@@ -17,7 +17,7 @@ Next.js 15 (App Router) + TypeScript + Tailwind v4 marketing site for LegionOne.
 ```bash
 pnpm install
 cp .env.example .env.local        # fill in keys (optional in dev)
-pnpm dev                          # http://localhost:3000  (redirects to /zh-HK)
+pnpm dev                          # http://localhost:3000  (Chinese at the root, /en for English)
 ```
 
 ## Build
@@ -61,7 +61,7 @@ lib/
   seo/               # metadata + JSON-LD helpers
 messages/
   zh-HK.json         # primary copy
-  en.json            # empty {} (translate later)
+  en.json            # English copy, mirrors zh-HK key for key
 ```
 
 ## Adding a page
@@ -74,7 +74,7 @@ messages/
 
 ## Editing copy
 
-All copy lives in `messages/zh-HK.json` (and `messages/en.json` for EN, currently `{}`). Keys are namespaced by page.
+All copy lives in `messages/zh-HK.json` (and `messages/en.json` for EN). Keys are namespaced by page, and `pnpm i18n:check` holds the two files structurally identical.
 
 ## Design system
 
@@ -114,4 +114,4 @@ pnpm serve:static      # serves out/ at http://localhost:3000
 - Team member bios use `lib/data/team.ts` placeholders (currently inline in `AboutPage.tsx`)
 - WhatsApp number placeholder `85200000000`
 - Sales email `sales@legionone.hk`
-- EN translations empty `{}` — translate later by mirroring zh-HK keys
+- EN translations are a mirror of zh-HK — keep both structurally identical (`pnpm i18n:check`)

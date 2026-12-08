@@ -26,9 +26,9 @@ Once deployed, the site lives at:
 https://oneup24.github.io/legion-www/
 ```
 
-EN at: `https://oneup24.github.io/legion-www/` (default locale, served from the root)
+HK Chinese at: `https://oneup24.github.io/legion-www/` (default locale, served from the root)
 
-HK Chinese at: `https://oneup24.github.io/legion-www/zh-HK/`
+EN at: `https://oneup24.github.io/legion-www/en/`
 
 The canonical host is defined once in `lib/seo/site.ts` and drives the canonical
 tags, the sitemap, robots.txt and every asset URL. It currently points at the
@@ -39,18 +39,18 @@ is provisioned.
 
 ## What works on GitHub Pages
 
-- ✅ All 11 pages render, in both languages (English at the root, zh-HK under `/zh-HK/`)
+- ✅ All 13 pages render, in both languages (HK Chinese at the root, EN under `/en/`) — 26 routes in the export
 - ✅ BookDemoModal opens (focus-trapped, ESC + backdrop close)
 - ✅ Inline SVG mockups (Dashboard, Finance, CRM)
 - ✅ Brand assets (Wordmark, LogoMark)
 - ✅ Animations + reduced-motion gating
-- ✅ Bilingual routing (`/` = EN, `/zh-HK/` = HK Chinese)
+- ✅ Bilingual routing (`/` = HK Chinese, `/en/` = EN)
 
 ## What doesn't work (static-only host)
 
 - ❌ `/api/lead` and `/api/partner-application` — **forms open the user's mail client via `mailto:`** instead. All fields are pre-filled in the email body. Customers reply to `sales@legionone.hk` and it works end-to-end.
 - ✅ OG images are static, but per page — `og/default`, `og/product`, `og/pricing`, `og/use-cases` and `og/security` are generated at build time from the brand mark.
-- ❌ Locale auto-detection from `Accept-Language` header — English is the default at the root, so it is served without a redirect.
+- ❌ Locale auto-detection from `Accept-Language` header — HK Chinese is the default at the root, so it is served without a redirect.
 
 ## Going to a real backend later
 

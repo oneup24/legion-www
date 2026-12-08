@@ -25,7 +25,7 @@ type Preset = {
 };
 
 /**
- * Section 3 — Ultimate PA.
+ * Section 4 — Ultimate PA.
  *
  * The one dark band on the page. The pillars above it are light and
  * explanatory; this block is the proof that they are connected, so it needs

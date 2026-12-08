@@ -6,7 +6,7 @@
 const url = process.argv[2];
 const port = 9222;
 
-const res = await fetch(`http://127.0.0.1:${port}/json/new?${encodeURIComponent(url)}`, {
+const res = await fetch(`http://localhost:${port}/json/new?${encodeURIComponent(url)}`, {
   method: "PUT",
 });
 const target = await res.json();

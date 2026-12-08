@@ -12,7 +12,7 @@ const tabIndex = Number(process.argv[4] || 0);
 const chipIndex = Number(process.argv[5] || 1);
 const port = 9222;
 
-const res = await fetch(`http://127.0.0.1:${port}/json/new?about:blank`, {
+const res = await fetch(`http://localhost:${port}/json/new?about:blank`, {
   method: "PUT",
 });
 const target = await res.json();

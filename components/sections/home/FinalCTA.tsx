@@ -6,7 +6,7 @@ import { useBookDemo } from "@/components/chrome/useBookDemo";
 import { whatsappUrl } from "@/lib/contact";
 
 /**
- * Section 6 — the closing call.
+ * Section 7 — the closing call.
  *
  * Two ways to start: the demo, or WhatsApp. Hong Kong owners reach for
  * WhatsApp first, and a form is a worse first move than a message.
@@ -32,6 +32,11 @@ export function FinalCTA() {
           </div>
 
           <div className="lg:col-span-5 lg:justify-self-end">
+            {/* The support promise, right above the two ways to start. */}
+            <div className="mb-6 rounded-card border border-line bg-canvas px-5 py-4">
+              <p className="t-caption text-ink-muted">{t("supportNote")}</p>
+            </div>
+
             <div className="flex flex-col gap-3 sm:flex-row sm:items-stretch lg:flex-col lg:items-end xl:flex-row xl:items-center xl:justify-end">
               <button
                 type="button"

@@ -18,7 +18,7 @@ type Badge = { label: string; desc: string };
  * Security page.
  *
  * Every line on this page is reused from copy the site already publishes —
- * the four certification badges from the homepage and the data-residency
+ * the certification badges from the homepage and the data-residency
  * answer from the pricing FAQ. Nothing here states a technical control,
  * uptime figure or certification detail that we have not already claimed.
  */
@@ -39,7 +39,7 @@ export function SecurityPage() {
         tone="void"
       />
 
-      {/* The four certifications */}
+      {/* The certifications we can stand behind */}
       <SectionShell tone="surface" hexField fieldOpacity={0.014}>
         <div className="shell section-y">
           <SectionHeader

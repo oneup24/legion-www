@@ -26,7 +26,7 @@ const port = 9222;
 
 mkdirSync(outDir, { recursive: true });
 
-const res = await fetch(`http://127.0.0.1:${port}/json/new?about:blank`, {
+const res = await fetch(`http://localhost:${port}/json/new?about:blank`, {
   method: "PUT",
 });
 const target = await res.json();

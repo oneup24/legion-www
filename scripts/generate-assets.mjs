@@ -148,11 +148,11 @@ const OG_VARIANTS = [
     headline: ["ENTERPRISE-GRADE", "SECURITY."],
     sub: "Built into the architecture. Your data stays in Hong Kong.",
     cta: "BOOK A FREE DEMO",
+    // Only the two claims the site can stand behind. A certification we
+    // cannot point at a source for does not go on a public preview card.
     items: [
-      "ISO 27001",
       "GDPR Ready",
       "AWS Hong Kong",
-      "Cyber Trust Mark",
     ],
   },
 ];
