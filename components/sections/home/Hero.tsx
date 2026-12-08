@@ -78,20 +78,22 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Trust strip */}
+      {/* Trust strip — grouped, not scattered across the full width */}
       <div className="relative border-y border-line bg-canvas-soft">
-        <div className="shell grid grid-cols-1 gap-x-8 gap-y-4 py-6 sm:grid-cols-2 lg:grid-cols-4">
-          {trust.map((item) => (
-            <div key={item} className="flex items-center gap-2.5">
-              <Check
-                size={15}
-                strokeWidth={2}
-                className="shrink-0 text-accent"
-                aria-hidden
-              />
-              <span className="t-caption text-ink-muted">{item}</span>
-            </div>
-          ))}
+        <div className="shell py-6">
+          <ul className="grid grid-cols-1 gap-x-10 gap-y-3 sm:grid-cols-2 xl:max-w-5xl xl:grid-cols-4">
+            {trust.map((item) => (
+              <li key={item} className="flex items-center gap-2.5">
+                <Check
+                  size={15}
+                  strokeWidth={2}
+                  className="shrink-0 text-accent"
+                  aria-hidden
+                />
+                <span className="t-caption text-ink-muted">{item}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

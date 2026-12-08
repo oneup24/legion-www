@@ -43,55 +43,63 @@ export function UltimatePA() {
 
   return (
     <SectionShell tone="paper" id="ultimate-pa">
-      <div className="shell section-y scroll-mt-20">
+      <div className="shell section-y-page scroll-mt-20">
         <div className="rounded-[28px] bg-inverse px-6 py-12 lg:px-16 lg:py-16">
           {/* Header */}
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end lg:gap-12">
-            <div className="lg:col-span-7">
-              <p className="t-label text-accent-bright">{t("kicker")}</p>
-              <h2 className="mt-5 t-display-1 t-balance text-inverse-ink">
-                {t("title")}
-              </h2>
-              <p className="mt-5 t-lead max-w-2xl text-inverse-muted">
-                {t("sub")}
-              </p>
-            </div>
+          <div>
+            <p className="t-label text-accent-bright">{t("kicker")}</p>
+            <h2 className="mt-5 t-display-1 t-balance max-w-4xl text-inverse-ink">
+              {t("title")}
+            </h2>
+            <p className="mt-5 t-lead max-w-2xl text-inverse-muted">
+              {t("sub")}
+            </p>
+          </div>
 
-            {/* Connected pillars */}
-            <div className="lg:col-span-5 lg:justify-self-end">
-              <p className="t-label text-inverse-muted">{t("connectedLabel")}</p>
-              <div className="mt-3 flex flex-wrap items-center gap-2">
-                {pillars.map((pillar, i) => (
-                  <React.Fragment key={pillar}>
-                    {i > 0 ? (
-                      <span
-                        aria-hidden
-                        className="text-[13px] text-inverse-muted"
-                      >
-                        {i === pillars.length - 1 ? "→" : "+"}
-                      </span>
-                    ) : null}
-                    <span
-                      className={`rounded-pill border px-4 py-1.5 text-[13px] font-medium ${
-                        i === pillars.length - 1
-                          ? "border-accent bg-accent text-white"
-                          : "border-line-inverse text-inverse-muted"
-                      }`}
-                    >
-                      {pillar}
+          {/* Connected pillars. Every separator travels with the pill it
+              introduces, so a wrap never leaves a dangling "+" on its own
+              line. */}
+          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-line-inverse pt-6">
+            <p className="t-label text-inverse-muted">{t("connectedLabel")}</p>
+            <div className="flex flex-wrap items-center gap-2">
+              {pillars.map((pillar, i) => {
+                const last = i === pillars.length - 1;
+                const pill = (
+                  <span
+                    className={`rounded-pill border px-4 py-1.5 text-[13px] font-medium ${
+                      last
+                        ? "border-accent bg-accent text-white"
+                        : "border-line-inverse text-inverse-muted"
+                    }`}
+                  >
+                    {pillar}
+                  </span>
+                );
+
+                if (i === 0) {
+                  return <React.Fragment key={pillar}>{pill}</React.Fragment>;
+                }
+
+                return (
+                  <span key={pillar} className="inline-flex items-center gap-2">
+                    <span aria-hidden className="text-[13px] text-inverse-muted">
+                      {last ? "→" : "+"}
                     </span>
-                  </React.Fragment>
-                ))}
-              </div>
+                    {pill}
+                  </span>
+                );
+              })}
             </div>
           </div>
 
           {/* Command panel */}
-          <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-8">
-            {/* Presets */}
+          <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-8">
+            {/* The controls: the three preset prompts, and the one that is
+                currently loaded. The loaded prompt sits under the list so
+                the two columns come out the same height. */}
             <div className="lg:col-span-4">
               <p className="t-label text-inverse-muted">{t("presetsLabel")}</p>
-              <div className="mt-4 space-y-2.5">
+              <div className="mt-4 flex flex-col gap-2.5">
                 {presets.map((item, index) => {
                   const selected = index === active;
                   return (
@@ -108,7 +116,7 @@ export function UltimatePA() {
                       }`}
                     >
                       <span
-                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold tabular-nums ${
+                        className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[12px] font-semibold tabular-nums ${
                           selected
                             ? "bg-accent text-white"
                             : "bg-inverse-3 text-inverse-muted"
@@ -117,7 +125,7 @@ export function UltimatePA() {
                         {index + 1}
                       </span>
                       <span
-                        className={`text-[14px] font-medium ${
+                        className={`text-[15px] font-medium ${
                           selected ? "text-inverse-ink" : "text-inverse-muted"
                         }`}
                       >
@@ -127,13 +135,12 @@ export function UltimatePA() {
                   );
                 })}
               </div>
-            </div>
 
-            {/* Prompt and answer */}
-            {preset ? (
-              <div className="lg:col-span-8" key={preset.key}>
-                {/* The prompt */}
-                <div className="rounded-card border border-line-inverse bg-inverse-2 px-5 py-4">
+              {preset ? (
+                <div
+                  key={`prompt-${preset.key}`}
+                  className="panel-in mt-6 rounded-card border border-line-inverse bg-inverse-2 px-5 py-4"
+                >
                   <div className="flex items-center gap-2">
                     <Sparkles
                       size={14}
@@ -147,9 +154,14 @@ export function UltimatePA() {
                   </div>
                   <p className="mt-3 t-body text-inverse-ink">{preset.prompt}</p>
                 </div>
+              ) : null}
+            </div>
 
+            {/* The answer */}
+            {preset ? (
+              <div className="lg:col-span-8" key={preset.key}>
                 {/* The answer */}
-                <div className="panel-in mt-4 rounded-card border border-line-inverse bg-inverse-2">
+                <div className="panel-in flex min-h-full flex-col rounded-card border border-line-inverse bg-inverse-2">
                   <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line-inverse px-5 py-4">
                     <div className="flex flex-wrap items-center gap-3">
                       <PillarTag tag={preset.response.tag} />
@@ -163,11 +175,11 @@ export function UltimatePA() {
                   </div>
 
                   {preset.response.rows.length > 0 ? (
-                    <ul className="divide-y divide-line-inverse">
+                    <ul className="flex flex-1 flex-col divide-y divide-line-inverse">
                       {preset.response.rows.map((row) => (
                         <li
                           key={row.headline}
-                          className="flex flex-wrap items-center gap-x-4 gap-y-1 px-5 py-4"
+                          className="flex flex-1 flex-wrap items-center gap-x-4 gap-y-1 px-5 py-4"
                         >
                           <PillarTag tag={row.tag} />
                           <span className="t-body flex-1 text-inverse-ink">
@@ -182,7 +194,7 @@ export function UltimatePA() {
                   ) : null}
 
                   {preset.response.tiles.length > 0 ? (
-                    <div className="grid grid-cols-1 gap-px bg-line-inverse sm:grid-cols-3">
+                    <div className="grid flex-1 grid-cols-1 gap-px bg-line-inverse sm:grid-cols-3">
                       {preset.response.tiles.map((tile) => (
                         <div key={tile.label} className="bg-inverse-2 px-5 py-4">
                           <p className="t-micro text-inverse-muted">

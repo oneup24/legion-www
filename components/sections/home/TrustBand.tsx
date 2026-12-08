@@ -1,6 +1,6 @@
 import * as React from "react";
 import { useTranslations } from "next-intl";
-import { ArrowRight, ShieldCheck } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 import { Link } from "@/lib/i18n/navigation";
 import { SectionShell } from "@/components/editorial/SectionShell";
 import { SectionHeader } from "@/components/editorial/SectionHeader";
@@ -23,11 +23,11 @@ export function TrustBand() {
 
   return (
     <SectionShell tone="paper">
-      <div className="shell section-y">
+      <div className="shell section-y-page">
         <SectionHeader index="04" kicker={t("kicker")} title={t("title")} lead={t("lead")} />
 
         {/* Part A — onboarding */}
-        <div className="mt-14">
+        <div className="mt-12">
           <p className="t-label text-ink-muted">{t("onboardingTitle")}</p>
           <ol className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-3">
             {onboarding.map((step) => (
@@ -48,9 +48,12 @@ export function TrustBand() {
         {/* Part B — the numbers */}
         <div className="mt-12 border-y border-line py-8">
           <p className="t-label text-ink-muted">{t("metricsTitle")}</p>
-          <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5 lg:grid-cols-4">
+          <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-7 lg:grid-cols-4">
             {metrics.map((metric) => (
-              <li key={metric} className="t-display-3 text-ink">
+              <li
+                key={metric}
+                className="border-t-2 border-accent pt-4 t-display-2 t-balance text-ink"
+              >
                 {metric}
               </li>
             ))}
@@ -59,19 +62,18 @@ export function TrustBand() {
 
         {/* Part C — accountant and security */}
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2">
-          <div className="rounded-card border border-line bg-white px-6 py-8">
+          <div className="flex flex-col rounded-card border border-line bg-white px-6 py-8">
             <h3 className="t-display-2 text-ink">{t("partnerTitle")}</h3>
             <p className="mt-4 t-body text-ink-muted">{t("partnerBody")}</p>
             <Link
               href="/partners"
-              className="link-arrow mt-6 inline-flex text-accent"
+              className="link-arrow mt-6 inline-flex self-start text-accent"
             >
               {t("partnerCta")}
-              <ArrowRight size={15} strokeWidth={1.75} aria-hidden />
             </Link>
           </div>
 
-          <div className="rounded-card border border-line bg-inverse px-6 py-8">
+          <div className="flex flex-col rounded-card border border-line bg-inverse px-6 py-8">
             <div className="flex items-center gap-2.5">
               <ShieldCheck
                 size={17}
@@ -81,11 +83,11 @@ export function TrustBand() {
               />
               <h3 className="t-display-3 text-inverse-ink">{tSecurity("label")}</h3>
             </div>
-            <ul className="mt-6 grid grid-cols-2 gap-3">
+            <ul className="mt-6 grid flex-1 grid-cols-2 grid-rows-2 gap-3">
               {badges.map((badge) => (
                 <li
                   key={badge.label}
-                  className="rounded-tile border border-line-inverse px-4 py-3 t-caption text-inverse-muted"
+                  className="flex items-center rounded-tile border border-line-inverse px-4 py-3 t-caption text-inverse-muted"
                 >
                   {badge.label}
                 </li>

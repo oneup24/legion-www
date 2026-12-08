@@ -119,7 +119,7 @@ export function Pillars() {
 
   return (
     <SectionShell tone="paper" id="pillars">
-      <div className="shell section-y scroll-mt-20">
+      <div className="shell section-y-page scroll-mt-20">
         <SectionHeader
           index="01"
           kicker={t("kicker")}
@@ -149,7 +149,7 @@ export function Pillars() {
                 tabIndex={selected ? 0 : -1}
                 onClick={() => select(index)}
                 onKeyDown={onKeyDown}
-                className={`scroll-mt-24 rounded-card border px-5 py-5 text-left transition-colors ${
+                className={`scroll-mt-24 rounded-card border px-5 py-4 text-left transition-colors ${
                   selected
                     ? "border-accent bg-accent-tint"
                     : "border-line bg-white hover:border-line-strong"
@@ -163,13 +163,13 @@ export function Pillars() {
                   {item.index}
                 </span>
                 <span
-                  className={`mt-2 block t-display-2 ${
+                  className={`mt-2 block t-display-3 ${
                     selected ? "text-ink" : "text-ink-muted"
                   }`}
                 >
                   {item.label}
                 </span>
-                <span className="mt-2 block t-caption leading-snug text-ink-muted">
+                <span className="mt-1.5 block t-caption leading-snug text-ink-muted">
                   {item.title}
                 </span>
               </button>
@@ -207,7 +207,10 @@ export function Pillars() {
               </p>
             </div>
 
-            <div className="lg:col-span-6">
+            {/* The mockup sits centred against the text column, so the two
+                halves of the panel read as one block rather than as a tall
+                column with a short card beside it. */}
+            <div className="lg:col-span-6 lg:flex lg:items-center">
               {tab.key === "crm" ? (
                 <CrmProfileCard {...tab.mockup} />
               ) : tab.key === "commerce" ? (

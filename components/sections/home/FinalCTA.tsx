@@ -21,8 +21,8 @@ export function FinalCTA() {
 
   return (
     <section className="bg-canvas-soft">
-      <div className="shell section-y">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end lg:gap-14">
+      <div className="shell section-y-page">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-14">
           <div className="lg:col-span-7">
             <p className="t-label text-accent">{t("kicker")}</p>
             <h2 className="mt-5 t-display-1 t-balance text-ink">
@@ -32,7 +32,7 @@ export function FinalCTA() {
           </div>
 
           <div className="lg:col-span-5 lg:justify-self-end">
-            <div className="flex flex-col items-start gap-3 sm:flex-row lg:flex-col lg:items-stretch">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-stretch lg:flex-col lg:items-end xl:flex-row xl:items-center xl:justify-end">
               <button
                 type="button"
                 onClick={() => {
@@ -40,7 +40,7 @@ export function FinalCTA() {
                   setBookOpen(true);
                 }}
                 data-cta-id="final_book_demo"
-                className="btn btn-accent"
+                className="btn btn-accent btn-lg"
               >
                 {t("primaryCta")}
               </button>
@@ -49,7 +49,7 @@ export function FinalCTA() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta-id="final_whatsapp"
-                className="btn btn-ghost"
+                className="btn btn-ghost btn-lg"
               >
                 {t("secondaryCta")}
               </a>

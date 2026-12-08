@@ -34,48 +34,54 @@ export function Footer() {
       />
 
       <div className="shell relative pt-14 pb-8">
-        {/* Wordmark */}
-        <div className="flex items-center gap-4">
-          <LogoMark size={34} tone="dark" />
-          <Wordmark size="sm" />
+        {/* Brand block and menu sit on one grid: the address has company to
+            sit under, and the four link columns are grouped instead of
+            floating across the full width. */}
+        <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
+          <div className="lg:col-span-3">
+            <div className="flex items-center gap-4">
+              <LogoMark size={34} tone="dark" />
+              <Wordmark size="sm" />
+            </div>
+            <p className="mt-6 t-micro text-ink-muted">
+              {t("address")} · hello@legionone.hk
+            </p>
+          </div>
+
+          {/* Menu */}
+          <div className="grid grid-cols-2 gap-x-5 gap-y-10 sm:grid-cols-4 lg:col-span-9">
+            <FooterCol title={t("product")}>
+              {pillarLinks.map((item) => (
+                <FooterAnchor key={item.label} href={item.href}>
+                  {item.label}
+                </FooterAnchor>
+              ))}
+            </FooterCol>
+
+            <FooterCol title={t("company")}>
+              <FooterLink href="/about">{tNav("about")}</FooterLink>
+              <FooterLink href="/partners">{tNav("partners")}</FooterLink>
+              <FooterLink href="/security">{t("security")}</FooterLink>
+              <FooterLink href="/contact">{tNav("contact")}</FooterLink>
+            </FooterCol>
+
+            <FooterCol title={t("industry")}>
+              <FooterLink href="/use-cases/trading">{t("trading")}</FooterLink>
+              <FooterLink href="/use-cases">{t("ecommerce")}</FooterLink>
+              <FooterLink href="/use-cases/professional-services">
+                {t("professionalServices")}
+              </FooterLink>
+            </FooterCol>
+
+            <FooterCol title={t("legal")}>
+              <FooterLink href="/privacy">{t("privacy")}</FooterLink>
+              <FooterLink href="/terms">{t("terms")}</FooterLink>
+            </FooterCol>
+          </div>
         </div>
 
-        {/* Menu */}
-        <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4">
-          <FooterCol title={t("product")}>
-            {pillarLinks.map((item) => (
-              <FooterAnchor key={item.label} href={item.href}>
-                {item.label}
-              </FooterAnchor>
-            ))}
-          </FooterCol>
-
-          <FooterCol title={t("company")}>
-            <FooterLink href="/about">{tNav("about")}</FooterLink>
-            <FooterLink href="/partners">{tNav("partners")}</FooterLink>
-            <FooterLink href="/security">{t("security")}</FooterLink>
-            <FooterLink href="/contact">{tNav("contact")}</FooterLink>
-          </FooterCol>
-
-          <FooterCol title={t("industry")}>
-            <FooterLink href="/use-cases/trading">{t("trading")}</FooterLink>
-            <FooterLink href="/use-cases">{t("ecommerce")}</FooterLink>
-            <FooterLink href="/use-cases/professional-services">
-              {t("professionalServices")}
-            </FooterLink>
-          </FooterCol>
-
-          <FooterCol title={t("legal")}>
-            <FooterLink href="/privacy">{t("privacy")}</FooterLink>
-            <FooterLink href="/terms">{t("terms")}</FooterLink>
-          </FooterCol>
-        </div>
-
-        {/* Address line */}
-        <div className="mt-12 flex flex-col gap-2 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="t-micro text-ink-muted">
-            {t("address")} · hello@legionone.hk
-          </p>
+        {/* Copyright */}
+        <div className="mt-12 border-t border-line pt-6">
           <p className="t-micro text-ink-muted">
             © {new Date().getFullYear()} LegionOne. {t("rights")}.
           </p>
