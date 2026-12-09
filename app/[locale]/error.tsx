@@ -34,7 +34,7 @@ export default function LocaleError({
         <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-x-8 gap-y-14">
           <div className="lg:col-span-7">
             <h1 className="t-display-hero t-balance text-ink">{t("title")}</h1>
-            <p className="mt-6 t-lead text-ink-muted max-w-xl text-body-cjk">
+            <p className="mt-6 t-lead text-ink-muted max-w-xl t-body-cjk">
               {t("body")}
             </p>
 

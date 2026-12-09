@@ -77,12 +77,12 @@
      Windows, Noto Sans CJK on Android. Those are named ahead of the
      generic fallbacks so the face is the same everywhere rather than
      whatever the browser picks. */
-  --font-display: var(--font-brand, var(--font-poppins)), "PingFang TC",
-    "PingFang HK", "Microsoft JhengHei", "Noto Sans CJK TC", "Noto Sans TC",
-    system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-body: var(--font-brand, var(--font-poppins)), "PingFang TC",
-    "PingFang HK", "Microsoft JhengHei", "Noto Sans CJK TC", "Noto Sans TC",
-    system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-brand, var(--font-poppins)), "PingFang HK",
+    "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", system-ui,
+    -apple-system, "Segoe UI", sans-serif;
+  --font-body: var(--font-brand, var(--font-poppins)), "PingFang HK",
+    "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", system-ui,
+    -apple-system, "Segoe UI", sans-serif;
 
   /* ---- radius ---- */
   --radius-card: 20px;

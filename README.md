@@ -78,7 +78,7 @@ All copy lives in `messages/zh-HK.json` (and `messages/en.json` for EN). Keys ar
 
 ## Design system
 
-Tokens in `app/globals.css` under `@theme`. Single Action Blue `#0066cc` is the only accent color. Typography uses Inter + Noto Sans TC (auto-loaded via `next/font/google`). CJK copy uses `text-body-cjk` for line-height 1.7.
+Tokens in `app/globals.css` under `@theme`. Single Action Blue `#0066cc` is the only accent color. Typography uses Poppins for Latin (the brand slot `--font-brand` is free for Gilroy) and the platform's own CJK face for Chinese — PingFang HK, Microsoft JhengHei or Noto Sans CJK, so a Traditional Chinese page ships no webfont. CJK copy uses `t-body-cjk` for line-height 1.7.
 
 ## Mockups
 
